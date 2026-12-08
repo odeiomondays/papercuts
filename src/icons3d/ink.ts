@@ -227,7 +227,15 @@ export function makeInkPass(width: number, height: number, opts: InkOptions = {}
         // overlaps: a jump in depth between two model pixels
         // (relative to the distance; with an orthographic camera, to the icon's own size)
         float r1 = uOrtho > 0.5 ? uRef[k] : min(d0, d1), r2 = uOrtho > 0.5 ? uRef[k] : min(d0, d2);
-        if (on.y > 0.5 && ((!b1 && abs(d1 - d0) > num.x * r1) || (!b2 && abs(d2 - d0) > num.x * r2))) inner = 1.0;
+        // A steep face (a wall seen nearly edge-on) changes depth fast but evenly, so a jump only
+        // counts where the slope breaks: the step past this pixel against the step before it.
+        // Without this a small icon's side walls fill in black.
+        if (on.y > 0.5) {
+          float dm1 = lin(vUv - vec2(px.x, 0.0)), dm2 = lin(vUv - vec2(0.0, px.y));
+          float s1 = dm1 > 1e5 ? 0.0 : d0 - dm1, s2 = dm2 > 1e5 ? 0.0 : d0 - dm2;
+          if ((!b1 && abs(d1 - d0) > num.x * r1 && abs(d1 - d0 - s1) > num.x * r1) ||
+              (!b2 && abs(d2 - d0) > num.x * r2 && abs(d2 - d0 - s2) > num.x * r2)) inner = 1.0;
+        }
         // seams: two different parts side by side
         if (on.w > 0.5) {
           float p0 = texture2D(tInfo, vUv).b;

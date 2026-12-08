@@ -59,6 +59,9 @@ export function holdButton(el: HTMLElement, o: HoldOptions) {
     stop();
   });
   el.addEventListener('pointercancel', stop);
+  // In a webview (Reddit's app) a held finger is taken for a scroll, a long-press menu or text
+  // selection, which cancels the pointer at once: the hold never draws. Keep the touch ours.
+  el.addEventListener('touchstart', (e) => e.preventDefault(), { passive: false });
   el.addEventListener('contextmenu', (e) => e.preventDefault());
   el.addEventListener('keydown', (e) => {
     if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {

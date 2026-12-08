@@ -584,6 +584,8 @@ button { font: inherit; color: inherit; }
 :is(.intro, .outro) .scrap svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .intro .tip { font: 700 13px/15px var(--type); white-space: normal; text-transform: uppercase; color: var(--paper); }
 .start { position: absolute; padding: 0; border: 0; background: none; color: var(--marker); cursor: pointer; touch-action: none; }
+/* held buttons: no long-press menu or text selection under a held finger (hold.ts) */
+.start, .end { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
 .startloop { position: absolute; left: 50%; top: 50%; width: 388.888px; height: 163px; margin: -81.5px 0 0 -194.444px; transform: rotate(168.11deg) scaleY(-1) scale(0.9, 0.92); }
 .startloop svg { position: absolute; left: -0.88%; top: -2.18%; overflow: visible; }
 .start .ic { font: 400 38px/0.9 var(--hand); text-transform: lowercase; }
