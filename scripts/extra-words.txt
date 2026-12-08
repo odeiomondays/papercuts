@@ -1,0 +1,28 @@
+# Short words from the usual word-game lists that SCOWL leaves out.
+aah aal aas aba abs aby ace ach act aff aft aga ags aha ahi ahs ais ait ala alb alp als alt ama ami
+ana ane ani arb arf att auk ava ave avo awa awn azo baa bah bal bam bap bas bel ben bes bey bio bis
+biz boa bod bop bos bot bro brr bub bur bys caf caw cay cee cel cep chi cig cis col con cor cos coz
+cru cud cwm dag dah dak dal dan dap daw deb dee def del dev dex dey dib dif dis dit doc doh dol dom
+don dor dos dow dui dun dup eau ecu edh eds eff efs eft eik eke eld ell els eme ems eng ens eon ere
+erg ern err ers ess eta eth fab fah fas fay feh fem fen fer fes fet feu fey fez fid fie fil fiz fob
+foh fon fop fou foy fro fub fud fug gab gad gae gak gam gan gar gat ged gee gey ghi gib gid gie gip
+git goa gor gos gox gul guv hae hah haj hao hap haw heh hep hes het hic hie hin hmm hoi hom hon hoy
+hup hyp ich ick ids iff ifs igg ilk ins ism jab jai jee jeu jib jin joe jow jun jus jut kab kae kaf
+kas kat kay kea kef keg ken kep kex khi kif kin kip kir kis koa kob koi kop kor kos kue kye lac lah
+lam lar las lat lav lea lee lei lek les let leu lev lex ley lib lin lis lit lob loo lop lox lum luv
+lux luz lye mac mae mag mas maw med meg mel mem mew mho mib mic mig mil mim mir mis moa moc mod mog
+moi mol mon moo mor mos mot mun mus mut myc nab nae nah nam nan naw nay neb nee neg nib nim nit nix
+nob nog noh nom noo nos nth nub nug nus oba obe obi oca oda ods oes oft oho ohs oka oke ole oms ono
+ons ooh oot ope ops ora orc ors ort ose oud ova oxo oxy pac pah pam pap pas pax pec ped peh pep per
+pes phi pht pia pic pis piu pix poh poi pol pom poo pow pox pst pud pug pul pur pus pya pye pyx qat
+qis qua rad rah rai raj ras rax reb rec ree ref reg rei rem rep res ret rev rex rho ria rif rin roc
+rom rya sab sac sae sag sal sau sax sec seg sei sel sen ser sha shh sib sic sim sis ska sol som son
+sos sot sou sox sri suk suq syn tad tae taj tam tao tas tat tau tav taw ted tee teg tel tet tew tho
+tic tis tod tog tom tor tsk tui tun tup tut tux twa tye udo ugh uke ulu umm ump uns upo ups urb urd
+urp uta ute uts vac vas vat vau vav vaw vee veg vex via vid vig vim voe vox vug vum wab wad wae wap
+wat waw wen wha wis wiz wos wot wud wye wyn xis yag yah yak yam yap yar yaw yay yeh yen yep yew yin
+yip yob yod yok yom yon yow yuk yum yup zag zap zas zax zed zee zek zen zep zes zig zin zit zoa zoo
+zuz zzz
+# a few longer ones
+zine zonk zouk qaid qadi qoph quey waqf dzos ghee zerk
+dzo

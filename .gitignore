@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-artifact/
+
+# raw downloads and review sheets: re-create with scripts/art/source.py and cutparts.py review
+art/sources/
+art/review/
+art/fonts/
+art/cache/
+
+# local Claude Code settings
+.claude/settings.local.json

@@ -1,0 +1,4080 @@
+{
+ "TEAPOT": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1940.228/1940.228_web.jpg",
+   "id": "cma119326",
+   "title": "Teapot",
+   "creator": "Nathaniel Hurd (American, 1730\u20131778)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1940.228"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2022.168.a/2022.168.a_web.jpg",
+   "id": "cma519488",
+   "title": "Teapot with Begonias",
+   "creator": "Seif\u016b Yohei III (Japanese, 1851\u20131914)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2022.168.a"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.500.1/1966.500.1_web.jpg",
+   "id": "cma142810",
+   "title": "Covered Teapot",
+   "creator": "Feodor Ivanovich R\u00fcckert (Russian, 1840\u20131917), House of Faberg\u00e9 (Russian, 1842\u20131918)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.500.1"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2022.168/2022.168_web.jpg",
+   "id": "cma447755",
+   "title": "Teapot with Begonias",
+   "creator": "Seif\u016b Yohei III (Japanese, 1851\u20131914)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2022.168"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP164167.jpg",
+   "id": "met8356",
+   "title": "Teapot",
+   "creator": "Jeronimus Alstyne",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/8356"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP103146.jpg",
+   "id": "met200114",
+   "title": "Teapot",
+   "creator": "I. C.",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/200114"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/98150.jpg",
+   "id": "met8371",
+   "title": "Teapot",
+   "creator": "William B. Heyer",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/8371"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/97302.jpg",
+   "id": "met8337",
+   "title": "Teapot",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/8337"
+  }
+ ],
+ "BEE": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Calliphora_vicina%2C_u%2C_Face%2C_DC_2014-04-24_-17.46.02_ZS_PMax_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Calliphora_vicina%2C_u%2C_Face%2C_DC_2014-04-24_-17.46.02_ZS_PMax_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc32781560",
+   "title": "Calliphora vicina, u, Face, DC 2014-04-24 -17.46.02 ZS PMax - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab, Beltsville, Maryland, United States",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Calliphora_vicina,_u,_Face,_DC_2014-04-24_-17.46.02_ZS_PMax_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Xylocopa_virginica_male_face.jpg/1280px-Xylocopa_virginica_male_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc40571271",
+   "title": "Xylocopa virginica male face.jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Xylocopa_virginica_male_face.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Perdita_bequaerti_%28head%29_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Perdita_bequaerti_%28head%29_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc24413959",
+   "title": "Perdita bequaerti (head) - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Native Bee Inventory and Monitoring Laboratory from Beltsville, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Perdita_bequaerti_(head)_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Stelis_lateralis%2C_F%2C_face_-_New_York%2C_Kings_County_2013-03-05-15.40_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Stelis_lateralis%2C_F%2C_face_-_New_York%2C_Kings_County_2013-03-05-15.40_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc45405092",
+   "title": "Stelis lateralis, F, face - New York, Kings County 2013-03-05-15.40 - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Stelis_lateralis,_F,_face_-_New_York,_Kings_County_2013-03-05-15.40_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bombus_impatiens%2C_f%2C_queen%2C_charles_co_%2818239590966%29.jpg/1280px-Bombus_impatiens%2C_f%2C_queen%2C_charles_co_%2818239590966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc42858654",
+   "title": "Bombus impatiens, f, queen, charles co (18239590966).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bombus_impatiens,_f,_queen,_charles_co_(18239590966).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Bombus_bifarius.jpg/1280px-Bombus_bifarius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc20530499",
+   "title": "Bombus bifarius.jpg",
+   "creator": "USGS Native Bee Inventory and Monitoring Laboratory",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bombus_bifarius.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bombus_griseocollis_frontal.jpg/1280px-Bombus_griseocollis_frontal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc20130447",
+   "title": "Bombus griseocollis frontal.jpg",
+   "creator": "USGS Native Bee Inventory and Monitoring Laboratory",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bombus_griseocollis_frontal.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bombus_bifarius%2C_face_2012-07-09-17.36.jpg/1280px-Bombus_bifarius%2C_face_2012-07-09-17.36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc41690258",
+   "title": "Bombus bifarius, face 2012-07-09-17.36.jpg",
+   "creator": "Sam Droege",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bombus_bifarius,_face_2012-07-09-17.36.jpg"
+  }
+ ],
+ "HAND": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/md/web-large/cop0451s1.jpg",
+   "id": "met478730",
+   "title": "Arm and Hand Fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/478730"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-57_180_38_view_4.jpg",
+   "id": "met549687",
+   "title": "right hand fragment with cartouche of the Aten",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/549687"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-44418-002.jpg",
+   "id": "met241016",
+   "title": "Terracotta fragment of a hand",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/241016"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/90125.jpg",
+   "id": "met209455",
+   "title": "Hand rail fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/209455"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1978.43/1978.43_web.jpg",
+   "id": "cma149386",
+   "title": "Hand Mirror",
+   "creator": "F\u00e9lix Bracquemond (French, 1833\u20131914), Auguste Rodin (French, 1840\u20131917), Alexander Riquet (French), Alexis Falize (French, 1811\u20131898)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1978.43"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1974.58/1974.58_web.jpg",
+   "id": "cma147960",
+   "title": "Hand-and-a-Half Sword",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1974.58"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1975.188/1975.188_web.jpg",
+   "id": "cma148196",
+   "title": "Hand Coil",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1975.188"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1924.128/1924.128_web.jpg",
+   "id": "cma106002",
+   "title": "The Reflection",
+   "creator": "Hand B, Auguste Rodin (French, 1840\u20131917)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1924.128"
+  }
+ ],
+ "OWL": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2020.178/2020.178_web.jpg",
+   "id": "cma83460",
+   "title": "Pair of Owl-shaped Jars",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2020.178"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2015.10/2015.10_web.jpg",
+   "id": "cma172388",
+   "title": "Lime Dipper or Pin with Owl",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2015.10"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2020.178.2/2020.178.2_web.jpg",
+   "id": "cma381860",
+   "title": "Owl-shaped Jar",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2020.178.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2020.178.1/2020.178.1_web.jpg",
+   "id": "cma381858",
+   "title": "Owl-shaped Jar",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2020.178.1"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/AOA49.jpg",
+   "id": "met315119",
+   "title": "Shield with owl figure",
+   "creator": "Moche artist(s)",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/315119"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP224140.jpg",
+   "id": "met308732",
+   "title": "Figure of an Owl",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/308732"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-25722-001.jpg",
+   "id": "met313402",
+   "title": "Miniature headdress with owl",
+   "creator": "Moche artist(s)",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/313402"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP168325.jpg",
+   "id": "met206628",
+   "title": "Eagle owl",
+   "creator": "Meissen Manufactory",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/206628"
+  }
+ ],
+ "HEN": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1973.221/1973.221_web.jpg",
+   "id": "cma147489",
+   "title": "Hen",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1973.221"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1984.58/1984.58_web.jpg",
+   "id": "cma152003",
+   "title": "Hen and Chicks Covered Tureen on Stand",
+   "creator": "Chelsea Porcelain Factory (Britain, London, 1745\u201384)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1984.58"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2000.3/2000.3_web.jpg",
+   "id": "cma161652",
+   "title": "Stand for a Hen and Chicks Tureen",
+   "creator": "Chelsea Porcelain Factory (Britain, London, 1745\u201384)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2000.3"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1984.58.a/1984.58.a_web.jpg",
+   "id": "cma152004",
+   "title": "Hen and Chicks Tureen",
+   "creator": "Chelsea Porcelain Factory (Britain, London, 1745\u201384)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1984.58.a"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/28_124_3.JPG",
+   "id": "met61190",
+   "title": "Rooster Figure",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/61190"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/DP-26621-003.jpg",
+   "id": "met564927",
+   "title": "Figure of a Rooster",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/564927"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/140873.jpg",
+   "id": "met6890",
+   "title": "Figure of a Rooster",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/6890"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP118312.jpg",
+   "id": "met251673",
+   "title": "Lead figure of a rooster",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/251673"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.501/1944.501_web.jpg",
+   "id": "cma124017",
+   "title": "Rooster",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1944.501"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1972.227/1972.227_web.jpg",
+   "id": "cma146806",
+   "title": "Rooster (Gallic Cock)",
+   "creator": "Raymond Duchamp-Villon (French, 1876\u20131918)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1972.227"
+  }
+ ],
+ "CROW": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1989.337/1989.337_web.jpg",
+   "id": "cma154757",
+   "title": "Augury of the crow (Vasakasajja Nayika)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1989.337"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1930.203/1930.203_web.jpg",
+   "id": "cma111673",
+   "title": "Full Moon with Crow on Plum Branch",
+   "creator": "Kawanabe Ky\u014dsai (Japanese, 1831\u20131889)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1930.203"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1970.77/1970.77_web.jpg",
+   "id": "cma145427",
+   "title": "Farmer Returning Home in Autumn",
+   "creator": "Yosa Buson (Japanese, 1716\u20131783)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1970.77"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1974.30/1974.30_web.jpg",
+   "id": "cma147929",
+   "title": "Crow on a Pomegranate",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1974.30"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800003.jpg",
+   "id": "met385471",
+   "title": "A Crow",
+   "creator": "Anonymous, Italian, 17th century",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/385471"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP205559.jpg",
+   "id": "met57222",
+   "title": "Crow on Tree",
+   "creator": "Shibata Zeshin",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/57222"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/LC-36_100_64_jps-006.jpg",
+   "id": "met57175",
+   "title": "Crow on a Rock",
+   "creator": "Sesson Sh\u016bkei",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/57175"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/36_100_54_108873.jpg",
+   "id": "met55384",
+   "title": "Crow on a Tree",
+   "creator": "Kano Naonobu",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/55384"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1921.1577/1921.1577_web.jpg",
+   "id": "cma102957",
+   "title": "Raven Rattle",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1921.1577"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1925.139/1925.139_web.jpg",
+   "id": "cma107418",
+   "title": "Panel from Model Cooking Stove:  Raven Flanked by Snake-Entwined Tortoises",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1925.139"
+  }
+ ],
+ "PARROT": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.447.a/1966.447.a_web.jpg",
+   "id": "cma142739",
+   "title": "Parrot from the Parrot on a Perch",
+   "creator": "Mikhail Evlampievich Perkhin (Russian, 1860\u20131903), House of Faberg\u00e9 (Russian, 1842\u20131918)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.447.a"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.447.b/1966.447.b_web.jpg",
+   "id": "cma142740",
+   "title": "Perch for the Parrot on a Perch",
+   "creator": "Mikhail Evlampievich Perkhin (Russian, 1860\u20131903), House of Faberg\u00e9 (Russian, 1842\u20131918)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.447.b"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.447/1966.447_web.jpg",
+   "id": "cma142738",
+   "title": "Parrot on a Perch ",
+   "creator": "House of Faberg\u00e9 (Russian, 1842\u20131918), Mikhail Evlampievich Perkhin (Russian, 1860\u20131903)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.447"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1984.190/1984.190_web.jpg",
+   "id": "cma151901",
+   "title": "Parrot",
+   "creator": "Zsolnay Factory (Hungarian)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1984.190"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/30_76_80_O1.jpg",
+   "id": "met61566",
+   "title": "Figure of Guanyin with Parrot",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/61566"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-15624-131.jpg",
+   "id": "met199454",
+   "title": "Parrot",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/199454"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP250606.jpg",
+   "id": "met192836",
+   "title": "Parrot",
+   "creator": "Bow Porcelain Factory",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/192836"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-1174-011.jpg",
+   "id": "met197493",
+   "title": "Parrot",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/197493"
+  }
+ ],
+ "NEST": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1958.289/1958.289_web.jpg",
+   "id": "cma135273",
+   "title": "The Bird's Nest Patriarch",
+   "creator": "Tawaraya S\u014dtatsu (Japanese, c. 1570\u2013c. 1640)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1958.289"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.129.1/1944.129.1_web.jpg",
+   "id": "cma123534",
+   "title": "Young Satyress Running with an Owl's Nest",
+   "creator": "Clodion (French, 1738\u20131814)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1944.129.1"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.129/1944.129_web.jpg",
+   "id": "cma123533",
+   "title": "Young Satyress Running with an Owl's Nest and Young Satyr Running with an Owl (pair of statuettes)",
+   "creator": "Clodion (French, 1738\u20131814)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1944.129"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1949.498/1949.498_web.jpg",
+   "id": "cma127175",
+   "title": "Marsh Scene with Cat and Birds",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1949.498"
+  }
+ ],
+ "EGG": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.436/1966.436_web.jpg",
+   "id": "cma142723",
+   "title": "Lapis Lazuli Easter Egg",
+   "creator": "Peter Carl Faberg\u00e9 (Russian, 1846\u20131920), House of Faberg\u00e9 (Russian, 1842\u20131918)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.436"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.436.a/1966.436.a_web.jpg",
+   "id": "cma142724",
+   "title": "Lapis Lazuli Easter Egg",
+   "creator": "Peter Carl Faberg\u00e9 (Russian, 1846\u20131920), House of Faberg\u00e9 (Russian, 1842\u20131918)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.436.a"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1963.673/1963.673_web.jpg",
+   "id": "cma140001",
+   "title": "Imperial Red Cross Easter Egg",
+   "creator": "Peter Carl Faberg\u00e9 (Russian, 1846\u20131920), Henrik Wigstr\u00f6m (Russian, 1862\u20131923), House of Faberg\u00e9 (Russian, 1842\u20131918)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1963.673"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2014.373/2014.373_web.jpg",
+   "id": "cma171588",
+   "title": "The Life of Buckingham",
+   "creator": "Augustus Leopold Egg (British, 1816-c. 1863)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2014.373"
+  }
+ ],
+ "PIGEON": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_web.jpg",
+   "id": "cma115405",
+   "title": "The Pigeon Tower at Bellevue",
+   "creator": "Paul Cezanne (French, 1839\u20131906)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1936.19"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2011.120.a/2011.120.a_web.jpg",
+   "id": "cma169206",
+   "title": "Section of the Two Pigeons Panel (Panneau deux pigeons)",
+   "creator": "Ren\u00e9 Lalique (French, 1860\u20131945)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2011.120.a"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2011.120.b/2011.120.b_web.jpg",
+   "id": "cma169207",
+   "title": "Section of the Two Pigeons Panel (Panneau deux pigeons)",
+   "creator": "Ren\u00e9 Lalique (French, 1860\u20131945)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2011.120.b"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1983.51.a/1983.51.a_web.jpg",
+   "id": "cma151483",
+   "title": "Tureen in the Form of a Pigeon",
+   "creator": "Sceaux Factory (French, active 1748\u201366)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1983.51.a"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/140874.jpg",
+   "id": "met3394",
+   "title": "Figure of a Dove",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/3394"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP-34413-003.jpg",
+   "id": "met852384",
+   "title": "Dove",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/852384"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/183921.jpg",
+   "id": "met203085",
+   "title": "Harlequin with dove",
+   "creator": "Meissen Manufactory",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/203085"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-15275-055.jpg",
+   "id": "met203313",
+   "title": "Dove (one of a pair)",
+   "creator": "Chelsea Porcelain Manufactory",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/203313"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.979/1917.979_web.jpg",
+   "id": "cma98304",
+   "title": "Hemidrachm: Chimaera (obverse); Dove (reverse)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.979"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2005.145.50.b/2005.145.50.b_web.jpg",
+   "id": "cma163671",
+   "title": "John the Baptist recognizes Christ by the appearance of a dove (folio 50 verso), from a Mirror of Holiness (Mir\u2019at al-quds) of Father Jerome Xavier",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2005.145.50.b"
+  }
+ ],
+ "WING": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/md/web-large/DT108.jpg",
+   "id": "met469961",
+   "title": "Wing Brooch",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/469961"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-14129-042.jpg",
+   "id": "met203725",
+   "title": "Wing chair",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/203725"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/SF30_120_47.jpg",
+   "id": "met196606",
+   "title": "Wing chair",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/196606"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-22_3_51_EGDP034886.jpg",
+   "id": "met576190",
+   "title": "Fragment of wing inlay",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/576190"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2022.86/2022.86_web.jpg",
+   "id": "cma515375",
+   "title": "Triptych with The Lamentation of Christ (center), St. Barbara (left wing), St. Catherine of Alexandria (right wing), The Annunciation (reverse wings)",
+   "creator": "Master of the Krainburg Altar (Austrian, active c. 1485\u20131510)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2022.86"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1980.102/1980.102_web.jpg",
+   "id": "cma149818",
+   "title": "Horse Bit with Winged Ibex Cheekpieces",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1980.102"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1984.158/1984.158_web.jpg",
+   "id": "cma151827",
+   "title": "Diptych with Scenes from the Life of Christ (left wing: Raising of Lazarus and Crucifixion) (right wing: Entry into Jerusalem and Entombment)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1984.158"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1999.2/1999.2_web.jpg",
+   "id": "cma160921",
+   "title": "Container with Deity Head and Winged Attendants",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1999.2"
+  }
+ ],
+ "FEATHER": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ostrich_Feather_Duster.jpg/1280px-Ostrich_Feather_Duster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc128944804",
+   "title": "Ostrich Feather Duster.jpg",
+   "creator": "freebie.photography",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ostrich_Feather_Duster.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ostrich_Feather_Duster_cropped.jpg/1280px-Ostrich_Feather_Duster_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc128944884",
+   "title": "Ostrich Feather Duster cropped.jpg",
+   "creator": "freebie.photography",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ostrich_Feather_Duster_cropped.jpg"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/56_124_1_O1.jpg",
+   "id": "met57294",
+   "title": "Feather",
+   "creator": "Shibata Zeshin",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/57294"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/TR.165.35.2011_e.JPG",
+   "id": "met319050",
+   "title": "Feather Symbol",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/319050"
+  }
+ ],
+ "CLAW": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP221332.jpg",
+   "id": "met451717",
+   "title": "Bowl with Eagle",
+   "creator": "Muslim Ibn al-Dahhan",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/451717"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/ada245.jpg",
+   "id": "met3174",
+   "title": "Drop-leaf Dining Table",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/3174"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-220-001.jpg",
+   "id": "met203946",
+   "title": "Inkwell (one of a pair) surmounted by finial figure representing vigilance",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/203946"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP108525.jpg",
+   "id": "met256827",
+   "title": "Glass cosmetic flask (kohl tube)",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/256827"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1915.533.a/1915.533.a_web.jpg",
+   "id": "cma94974",
+   "title": "Fragment from Black-Figure Neck-Amphora of Panathenaic Shape (Storage Vessel): Apollo and Zeus",
+   "creator": "Antimenes Painter (Greek, Attic, active c. 530\u2013510 BCE)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1915.533.a"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2010.231/2010.231_web.jpg",
+   "id": "cma168479",
+   "title": "Necklace (amazipho)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2010.231"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.492/1944.492_web.jpg",
+   "id": "cma124005",
+   "title": "Dragon in foliage with lion and phoenix heads",
+   "creator": "Sahkulu (Turkish, active 1526\u201356)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1944.492"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1915.536/1915.536_web.jpg",
+   "id": "cma94983",
+   "title": "Ramblers over a Winding Stream",
+   "creator": "Luo Zhichuan (Chinese, active 1280s\u20131320s)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1915.536"
+  }
+ ],
+ "TALON": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP836413.jpg",
+   "id": "met360017",
+   "title": "Zeus as an eagle, abducting Ganymede",
+   "creator": "Giovanni Battista Palumba",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/360017"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/cl/web-large/DP102942.jpg",
+   "id": "met471867",
+   "title": "Lectern in the Form of an Eagle",
+   "creator": "Jehan Aert van Tricht",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/471867"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/mi/web-large/DP58.82.jpg",
+   "id": "met505326",
+   "title": "Side (Snare) Drum",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/505326"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP242971.jpg",
+   "id": "met3734",
+   "title": "Flask",
+   "creator": "Kentucky Glass Works",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/3734"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1926.466/1926.466_web.jpg",
+   "id": "cma108785",
+   "title": "The Griffin",
+   "creator": "Martin Schongauer (German, c. 1450\u20131491)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1926.466"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1950.2/1950.2_web.jpg",
+   "id": "cma127520",
+   "title": "Fragment",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1950.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1954.798/1954.798_web.jpg",
+   "id": "cma132329",
+   "title": "Inkwell and Candlestick with the Infant Hercules Killing the Serpents",
+   "creator": "Severo da Ravenna (Italian, c. 1496\u2013c. 1543)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1954.798"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1950.6/1950.6_web.jpg",
+   "id": "cma127970",
+   "title": "Cope",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1950.6"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/217260.jpg",
+   "id": "met437",
+   "title": "Bedstead",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/437"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP222431.jpg",
+   "id": "met1428",
+   "title": "Card Table",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/1428"
+  }
+ ],
+ "WORM": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Vegetable_Mould_and_Worms_figure_5.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc7281197",
+   "title": "Vegetable Mould and Worms figure 5.png",
+   "creator": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Mould_and_Worms_figure_5.png"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Vegetable_Mould_and_Worms_figure_1_%28English_labels%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc6952498",
+   "title": "Vegetable Mould and Worms figure 1 (English labels).png",
+   "creator": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Mould_and_Worms_figure_1_(English_labels).png"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1970.136/1970.136_web.jpg",
+   "id": "cma144931",
+   "title": "Brush Washer in Shape of a Leaf",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1970.136"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2010.154/2010.154_web.jpg",
+   "id": "cma168322",
+   "title": "Icon of the Mother of God and Infant Christ (Virgin Eleousa)",
+   "creator": "Angelos Akotantos (Cretan, died 1450)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2010.154"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1951.260/1951.260_web.jpg",
+   "id": "cma128267",
+   "title": "Roller Printed Cotton Textile",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1951.260"
+  }
+ ],
+ "CAGE": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/rl/web-large/SLP1743-2-WithLid.jpg",
+   "id": "met461495",
+   "title": "Bird-cage cup",
+   "creator": "Chinese",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/461495"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/1982_238_1_O1.jpg",
+   "id": "met41997",
+   "title": "Bird cage with hook",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/41997"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/10_211_779_O1_sf.jpg",
+   "id": "met60151",
+   "title": "Netsuke of Bird Cage",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/60151"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ph/web-large/DP312746.jpg",
+   "id": "met306255",
+   "title": "Lady in Open Window with Bird Cage",
+   "creator": "Calvert Richard Jones",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/306255"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.627.1/1917.627.1_web.jpg",
+   "id": "cma97998",
+   "title": "Candelabrum Depicting an Allegorical Figure of Matrimony",
+   "creator": "Derby Porcelain Factory (Chelsea-Derby Period, 1770\u201384)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.627.1"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.627/1917.627_web.jpg",
+   "id": "cma97997",
+   "title": "Pair of Candelabra Depicting Allegorical Figures of Liberty and Matrimony",
+   "creator": "Derby Porcelain Factory (Chelsea-Derby Period, 1770\u201384)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.627"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.627.2/1917.627.2_web.jpg",
+   "id": "cma97999",
+   "title": "Candelabrum Depicting an Allegorical Figure of Liberty",
+   "creator": "Derby Porcelain Factory (Chelsea-Derby Period, 1770\u201384)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.627.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1962.252/1962.252_web.jpg",
+   "id": "cma137327",
+   "title": "Group with Birdcage",
+   "creator": "Staffordshire Factory (British), John Voyez (French)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1962.252"
+  }
+ ],
+ "SEED": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1995.211/1995.211_web.jpg",
+   "id": "cma159002",
+   "title": "Man's Bwami Prestige Cap (sawamazembe)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1995.211"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2025.118/2025.118_web.jpg",
+   "id": "cma679368",
+   "title": "Bird on Lotus",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2025.118"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1997.118/1997.118_web.jpg",
+   "id": "cma159746",
+   "title": "Divine couple seated in a lotus blossom",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1997.118"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1973.66/1973.66_web.jpg",
+   "id": "cma147565",
+   "title": "Necklace Bead and Pair of Pendants in the Shape of an Auspicious Symbol",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1973.66"
+  }
+ ],
+ "ANT": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mutillid_wasp%2C_U%2C_Side%2C_CA%2C_Bernardino_Co_2013-08-01-15.20_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Mutillid_wasp%2C_U%2C_Side%2C_CA%2C_Bernardino_Co_2013-08-01-15.20_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc49850716",
+   "title": "Mutillid wasp, U, Side, CA, Bernardino Co 2013-08-01-15.20 - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mutillid_wasp,_U,_Side,_CA,_Bernardino_Co_2013-08-01-15.20_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Miscellaneous_ant%2C_face%2C_MAGLEV_2020-08-12-18.37.05_ZS_PMax_UDR_%2850328035636%29.jpg/1280px-Miscellaneous_ant%2C_face%2C_MAGLEV_2020-08-12-18.37.05_ZS_PMax_UDR_%2850328035636%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc105003992",
+   "title": "Miscellaneous ant, face, MAGLEV 2020-08-12-18.37.05 ZS PMax UDR (50328035636).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Miscellaneous_ant,_face,_MAGLEV_2020-08-12-18.37.05_ZS_PMax_UDR_(50328035636).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ant%2C_St_michaels%2C_jan_reese%2C_talbot%2C_waxwing%2C_facedarker_2016-07-15-17.07_%2828263335191%29.jpg/1280px-Ant%2C_St_michaels%2C_jan_reese%2C_talbot%2C_waxwing%2C_facedarker_2016-07-15-17.07_%2828263335191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc50540061",
+   "title": "Ant, St michaels, jan reese, talbot, waxwing, facedarker 2016-07-15-17.07 (28263335191).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ant,_St_michaels,_jan_reese,_talbot,_waxwing,_facedarker_2016-07-15-17.07_(28263335191).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ant%2C_St_michaels%2C_jan_reese%2C_talbot%2C_waxwing%2C_side_2016-07-19-13.44_%2828723205391%29.jpg/1280px-Ant%2C_St_michaels%2C_jan_reese%2C_talbot%2C_waxwing%2C_side_2016-07-19-13.44_%2828723205391%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc50539967",
+   "title": "Ant, St michaels, jan reese, talbot, waxwing, side 2016-07-19-13.44 (28723205391).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ant,_St_michaels,_jan_reese,_talbot,_waxwing,_side_2016-07-19-13.44_(28723205391).jpg"
+  }
+ ],
+ "FLY": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Muscid_fly_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Muscid_fly_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc24410107",
+   "title": "Muscid fly - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Native Bee Inventory and Monitoring Laboratory from Beltsville, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Muscid_fly_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Chlorotabanus_crepuscularis_%28Green_Horse_Fly%29_-_Duck%2C_North_Carolina_2016-01-07-14.30_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Chlorotabanus_crepuscularis_%28Green_Horse_Fly%29_-_Duck%2C_North_Carolina_2016-01-07-14.30_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc46340251",
+   "title": "Chlorotabanus crepuscularis (Green Horse Fly) - Duck, North Carolina 2016-01-07-14.30 - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Chlorotabanus_crepuscularis_(Green_Horse_Fly)_-_Duck,_North_Carolina_2016-01-07-14.30_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tritoxa_flexa_%28the_Black_onion_fly%29%2C_F%2C_Side%2C_MD_2013-06-18-15.39_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Tritoxa_flexa_%28the_Black_onion_fly%29%2C_F%2C_Side%2C_MD_2013-06-18-15.39_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc45446157",
+   "title": "Tritoxa flexa (the Black onion fly), F, Side, MD 2013-06-18-15.39 - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tritoxa_flexa_(the_Black_onion_fly),_F,_Side,_MD_2013-06-18-15.39_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Smilax_herbacea%2C_Howard_County%2C_MD_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Smilax_herbacea%2C_Howard_County%2C_MD_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc66308043",
+   "title": "Smilax herbacea, Howard County, MD - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Smilax_herbacea,_Howard_County,_MD_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chlorotabanus_crepuscularis%2C_Green_horse_fly%2C_Duck%2C_NC_2016-01-07-14.51_%2823927025329%29.jpg/1280px-Chlorotabanus_crepuscularis%2C_Green_horse_fly%2C_Duck%2C_NC_2016-01-07-14.51_%2823927025329%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc47231959",
+   "title": "Chlorotabanus crepuscularis, Green horse fly, Duck, NC 2016-01-07-14.51 (23927025329).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Chlorotabanus_crepuscularis,_Green_horse_fly,_Duck,_NC_2016-01-07-14.51_(23927025329).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Stable_fly_-_Flickr_-_jeans_Photos.jpg/1280px-Stable_fly_-_Flickr_-_jeans_Photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc92727335",
+   "title": "Stable fly - Flickr - jeans Photos.jpg",
+   "creator": "Jean and Fred from  Perth, Australia",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stable_fly_-_Flickr_-_jeans_Photos.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cynipidae_%28Ganaspis_spp.%29_%289959013884%29.jpg/1280px-Cynipidae_%28Ganaspis_spp.%29_%289959013884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc37144645",
+   "title": "Cynipidae (Ganaspis spp.) (9959013884).jpg",
+   "creator": "Benjamin Smith from United States",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cynipidae_(Ganaspis_spp.)_(9959013884).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Fly%2C_md%2C_kent%2C_eastern_neck%2C_nwr%2Cface_2015-05-25-14.21.32_ZS_PMax_%2818101359401%29.jpg/1280px-Fly%2C_md%2C_kent%2C_eastern_neck%2C_nwr%2Cface_2015-05-25-14.21.32_ZS_PMax_%2818101359401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc40571230",
+   "title": "Fly, md, kent, eastern neck, nwr,face 2015-05-25-14.21.32 ZS PMax (18101359401).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fly,_md,_kent,_eastern_neck,_nwr,face_2015-05-25-14.21.32_ZS_PMax_(18101359401).jpg"
+  }
+ ],
+ "WASP": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Wasp_%28head%29_-_Timucuan_Ecological_and_Historic_Preserve_-_Florida_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Wasp_%28head%29_-_Timucuan_Ecological_and_Historic_Preserve_-_Florida_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc25191132",
+   "title": "Wasp (head) - Timucuan Ecological and Historic Preserve - Florida - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "Sam Droege from Beltsville, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wasp_(head)_-_Timucuan_Ecological_and_Historic_Preserve_-_Florida_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mutillid_wasp%2C_U%2C_Side%2C_CA%2C_Bernardino_Co_2013-08-01-15.20_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg/1280px-Mutillid_wasp%2C_U%2C_Side%2C_CA%2C_Bernardino_Co_2013-08-01-15.20_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc49850716",
+   "title": "Mutillid wasp, U, Side, CA, Bernardino Co 2013-08-01-15.20 - USGS Bee Inventory and Monitoring Laboratory.jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mutillid_wasp,_U,_Side,_CA,_Bernardino_Co_2013-08-01-15.20_-_USGS_Bee_Inventory_and_Monitoring_Laboratory.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Wasp_3_2012-06-18-17.59.jpg/1280px-Wasp_3_2012-06-18-17.59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc41690235",
+   "title": "Wasp 3 2012-06-18-17.59.jpg",
+   "creator": "Sam Droege",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wasp_3_2012-06-18-17.59.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Wasp_3%2C_U%2C_Maryland%2C_back_2015-07-14-11.43.53_ZS_PMax.jpg/1280px-Wasp_3%2C_U%2C_Maryland%2C_back_2015-07-14-11.43.53_ZS_PMax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc42207956",
+   "title": "Wasp 3, U, Maryland, back 2015-07-14-11.43.53 ZS PMax.jpg",
+   "creator": "Sam Droege",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wasp_3,_U,_Maryland,_back_2015-07-14-11.43.53_ZS_PMax.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Elizabeth_L._Remba_Gardner%2C_Women%27s_Airforce_Service_Pilots%2C_NARA-542191.jpg/1280px-Elizabeth_L._Remba_Gardner%2C_Women%27s_Airforce_Service_Pilots%2C_NARA-542191.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc871645",
+   "title": "Elizabeth L. Remba Gardner, Women's Airforce Service Pilots, NARA-542191.jpg",
+   "creator": "US Department of the Air Force.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_L._Remba_Gardner,_Women%27s_Airforce_Service_Pilots,_NARA-542191.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hot_gas_giant_exoplanet_WASP-43_b_%28artist%E2%80%99s_concept%29_%28WASP43b-1%29.tiff/lossy-page1-1280px-Hot_gas_giant_exoplanet_WASP-43_b_%28artist%E2%80%99s_concept%29_%28WASP43b-1%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc147925276",
+   "title": "Hot gas giant exoplanet WASP-43 b (artist\u2019s concept) (WASP43b-1).tiff",
+   "creator": "NASA, ESA, CSA, R. Crawford (STSci)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hot_gas_giant_exoplanet_WASP-43_b_(artist%E2%80%99s_concept)_(WASP43b-1).tiff"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hot_gas_giant_exoplanet_WASP-43_b_%28artist%E2%80%99s_concept%29_%28WASP43b-1%29.jpg/1280px-Hot_gas_giant_exoplanet_WASP-43_b_%28artist%E2%80%99s_concept%29_%28WASP43b-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc147925277",
+   "title": "Hot gas giant exoplanet WASP-43 b (artist\u2019s concept) (WASP43b-1).jpg",
+   "creator": "NASA, ESA, CSA, R. Crawford (STSci)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hot_gas_giant_exoplanet_WASP-43_b_(artist%E2%80%99s_concept)_(WASP43b-1).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Exoplanet_WASP-96_b_%28NIRISS_Transmission_Spectrum%29_%28weic2206a%29.jpeg/1280px-Exoplanet_WASP-96_b_%28NIRISS_Transmission_Spectrum%29_%28weic2206a%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc125408663",
+   "title": "Exoplanet WASP-96 b (NIRISS Transmission Spectrum) (weic2206a).jpeg",
+   "creator": "NASA, ESA, CSA, STScI, and the Webb ERO Production Team",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Exoplanet_WASP-96_b_(NIRISS_Transmission_Spectrum)_(weic2206a).jpeg"
+  }
+ ],
+ "HIVE": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/All_We_Have_is_Each_Other_-_Mutual_Aid.png/1280px-All_We_Have_is_Each_Other_-_Mutual_Aid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc144848237",
+   "title": "All We Have is Each Other - Mutual Aid.png",
+   "creator": "N.O. Bonzo",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:All_We_Have_is_Each_Other_-_Mutual_Aid.png"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/DalgarvenBeeSkep.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc16411504",
+   "title": "DalgarvenBeeSkep.jpg",
+   "creator": "Rosser1954 (talk)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:DalgarvenBeeSkep.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/1911_Britannica_-_Bee_-_Straw_skep.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc37591926",
+   "title": "1911 Britannica - Bee - Straw skep.png",
+   "creator": "Encyclop\u00e6dia Britannica, 1911",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1911_Britannica_-_Bee_-_Straw_skep.png"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/SkepLHist.JPG/1280px-SkepLHist.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc15853880",
+   "title": "SkepLHist.JPG",
+   "creator": "Simon Speed",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:SkepLHist.JPG"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.611/1917.611_web.jpg",
+   "id": "cma97971",
+   "title": "Figures Depicting the Four Seasons",
+   "creator": "Bristol Porcelain Factory (British, 1770\u201381)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.611"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.611.3/1917.611.3_web.jpg",
+   "id": "cma97974",
+   "title": "Figure of Summer from the Four Seasons",
+   "creator": "Bristol Porcelain Factory (British, 1770\u201381)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.611.3"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/1987_424_3_3_264870.jpg",
+   "id": "met37729",
+   "title": "Small Bell of  Beehive Shape.",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/37729"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB873258.jpg",
+   "id": "met644016",
+   "title": "Archaic Bee-Hive Huts, from the Habitations of Man series (N113) issued by W. Duke, Sons & Co. to promote Honest Long Cut Smoking and Chewing Tobacco",
+   "creator": "The Giles Company",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/644016"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/dp/web-large/268724.jpg",
+   "id": "met357062",
+   "title": "An Emblem of Europe",
+   "creator": "Anonymous, British, 18th century",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/357062"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP815649.jpg",
+   "id": "met396389",
+   "title": "Allegories of Wisdom and Truth Leading the Infant Arts to America",
+   "creator": "John James Barralet",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/396389"
+  }
+ ],
+ "MOTH": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Velvetbean_caterpillar%2C_eggs_2014-06-06-14.48.01_ZS_PMax_%2815753693807%29.jpg/1280px-Velvetbean_caterpillar%2C_eggs_2014-06-06-14.48.01_ZS_PMax_%2815753693807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc38183105",
+   "title": "Velvetbean caterpillar, eggs 2014-06-06-14.48.01 ZS PMax (15753693807).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Velvetbean_caterpillar,_eggs_2014-06-06-14.48.01_ZS_PMax_(15753693807).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Corn_earworm%2C_moth%2C_back_2014-06-06-15.37.55_ZS_PMax_%2815751290678%29.jpg/1280px-Corn_earworm%2C_moth%2C_back_2014-06-06-15.37.55_ZS_PMax_%2815751290678%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc38183115",
+   "title": "Corn earworm, moth, back 2014-06-06-15.37.55 ZS PMax (15751290678).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Corn_earworm,_moth,_back_2014-06-06-15.37.55_ZS_PMax_(15751290678).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Southern_armyworm%2C_moth%2Cside_2014-06-06-15.11.57_ZS_PMax_%2815318600083%29.jpg/1280px-Southern_armyworm%2C_moth%2Cside_2014-06-06-15.11.57_ZS_PMax_%2815318600083%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc38183125",
+   "title": "Southern armyworm, moth,side 2014-06-06-15.11.57 ZS PMax (15318600083).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Southern_armyworm,_moth,side_2014-06-06-15.11.57_ZS_PMax_(15318600083).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Southern_armyworm%2C_moth%2C_face_2014-06-06-16.32.21_ZS_PMax_%2815752514257%29.jpg/1280px-Southern_armyworm%2C_moth%2C_face_2014-06-06-16.32.21_ZS_PMax_%2815752514257%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc38183126",
+   "title": "Southern armyworm, moth, face 2014-06-06-16.32.21 ZS PMax (15752514257).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Southern_armyworm,_moth,_face_2014-06-06-16.32.21_ZS_PMax_(15752514257).jpg"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2019.9/2019.9_web.jpg",
+   "id": "cma329329",
+   "title": "Convolvulus and Metamorphosis of the Convolvulus Hawk Moth",
+   "creator": "Maria Sibylla Merian (German, active Netherlands, 1647\u20131717)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2019.9"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1971.132/1971.132_web.jpg",
+   "id": "cma145907",
+   "title": "Lily and Butterflies",
+   "creator": "Liu Shanshou (Chinese, active 1300s)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1971.132"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1956.325.2/1956.325.2_web.jpg",
+   "id": "cma133714",
+   "title": "Flora and Zephyrus (from Set of Ovid's  Metamorphoses)",
+   "creator": "Gobelins Manufactory (France, Paris, est. 1662)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1956.325.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1960.108/1960.108_web.jpg",
+   "id": "cma136207",
+   "title": "Flowers in a Glass",
+   "creator": "Ambrosius Bosschaert (Dutch, 1573\u20131621)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1960.108"
+  }
+ ],
+ "BEETLE": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sap_Beetle_2015-04-13-21.55.11_ZS_PMax_%2816529185964%29.jpg/1280px-Sap_Beetle_2015-04-13-21.55.11_ZS_PMax_%2816529185964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc39789084",
+   "title": "Sap Beetle 2015-04-13-21.55.11 ZS PMax (16529185964).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sap_Beetle_2015-04-13-21.55.11_ZS_PMax_(16529185964).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bee_cute_furry_face%2C_m%2C_argentina%2C_face_2014-08-07-18.21.23_ZS_PMax_%2815436592557%29.jpg/1280px-Bee_cute_furry_face%2C_m%2C_argentina%2C_face_2014-08-07-18.21.23_ZS_PMax_%2815436592557%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc38183198",
+   "title": "Bee cute furry face, m, argentina, face 2014-08-07-18.21.23 ZS PMax (15436592557).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bee_cute_furry_face,_m,_argentina,_face_2014-08-07-18.21.23_ZS_PMax_(15436592557).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Beetle%2C_face%2C_eastern_neck%2C_nwr%2C_face_2015-05-25-14.13.26_ZS_PMax.jpg/1280px-Beetle%2C_face%2C_eastern_neck%2C_nwr%2C_face_2015-05-25-14.13.26_ZS_PMax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc41690260",
+   "title": "Beetle, face, eastern neck, nwr, face 2015-05-25-14.13.26 ZS PMax.jpg",
+   "creator": "Sam Droege",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Beetle,_face,_eastern_neck,_nwr,_face_2015-05-25-14.13.26_ZS_PMax.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Beetle_from_Spatterdock%2C_back%2C_Upper_Marlboro_2013-10-08-19.54.02_ZS_PMax_%2816066234080%29.jpg/1280px-Beetle_from_Spatterdock%2C_back%2C_Upper_Marlboro_2013-10-08-19.54.02_ZS_PMax_%2816066234080%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc38183057",
+   "title": "Beetle from Spatterdock, back, Upper Marlboro 2013-10-08-19.54.02 ZS PMax (16066234080).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Beetle_from_Spatterdock,_back,_Upper_Marlboro_2013-10-08-19.54.02_ZS_PMax_(16066234080).jpg"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.376/1966.376_web.jpg",
+   "id": "cma142652",
+   "title": "Cabbage and Beetle",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.376"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.465/1966.465_web.jpg",
+   "id": "cma142760",
+   "title": "Ladybird Beetle Pillbox",
+   "creator": "House of Faberg\u00e9 (Russian, 1842\u20131918), Mikhail Evlampievich Perkhin (Russian, 1860\u20131903)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.465"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2018.106/2018.106_web.jpg",
+   "id": "cma314239",
+   "title": "Princess smoking a hookah",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2018.106"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2022.9/2022.9_web.jpg",
+   "id": "cma452194",
+   "title": "Studies of Insects",
+   "creator": "Johannes Bronckhorst (Netherlands, 1648\u20131727)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2022.9"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-33_1_55_EGDP032990.jpg",
+   "id": "met546338",
+   "title": "Scarab",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/546338"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP144776.jpg",
+   "id": "met243606",
+   "title": "Scarab",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/243606"
+  }
+ ],
+ "LARVA": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/ZooKeys_-_Ancyronyx_punkti_%28larva%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc47269499",
+   "title": "ZooKeys - Ancyronyx punkti (larva).jpg",
+   "creator": "Hendrik Freitag &amp; Michael Balke",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ZooKeys_-_Ancyronyx_punkti_(larva).jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/ZooKeys_-_Ancyronyx_montanus_%28larva%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc47269485",
+   "title": "ZooKeys - Ancyronyx montanus (larva).jpg",
+   "creator": "Hendrik Freitag &amp; Michael Balke",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ZooKeys_-_Ancyronyx_montanus_(larva).jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/ZooKeys_-_Ancyronyx_buhid_%28larva%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc47269436",
+   "title": "ZooKeys - Ancyronyx buhid (larva).jpg",
+   "creator": "Hendrik Freitag",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ZooKeys_-_Ancyronyx_buhid_(larva).jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/ZooKeys_-_Ancyronyx_minerva_%28larva%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc47269439",
+   "title": "ZooKeys - Ancyronyx minerva (larva).jpg",
+   "creator": "Hendrik Freitag &amp; Michael Balke",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ZooKeys_-_Ancyronyx_minerva_(larva).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/IDF-D9-Zachi-Evenor-001.jpg/1280px-IDF-D9-Zachi-Evenor-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc19224792",
+   "title": "IDF-D9-Zachi-Evenor-001.jpg",
+   "creator": "Zachi Evenor, Israel",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:IDF-D9-Zachi-Evenor-001.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Green_caterpillar_%281%29.jpg/1280px-Green_caterpillar_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc12167851",
+   "title": "Green caterpillar (1).jpg",
+   "creator": "Andrew Magill from Boulder, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Green_caterpillar_(1).jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Agriopis_leucophaearia_%28Geometridae%29_-_%28caterpillar%29%2C_Arnhem%2C_the_Netherlands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc147948753",
+   "title": "Agriopis leucophaearia (Geometridae) - (caterpillar), Arnhem, the Netherlands.jpg",
+   "creator": "This image is created by user B. Schoenmakers at Waarneming.nl, a source of nature observations in the Netherlands.",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agriopis_leucophaearia_(Geometridae)_-_(caterpillar),_Arnhem,_the_Netherlands.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Saltmarsh_caterpillar_%28Estigmene_acrea%29_%2843635800464%29.jpg/1280px-Saltmarsh_caterpillar_%28Estigmene_acrea%29_%2843635800464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc72977651",
+   "title": "Saltmarsh caterpillar (Estigmene acrea) (43635800464).jpg",
+   "creator": "Will Brown",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Saltmarsh_caterpillar_(Estigmene_acrea)_(43635800464).jpg"
+  }
+ ],
+ "PINCER": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Pincers_and_Pliers_%E2%80%A2_p785_%E2%80%A2_Scammell%27s_Cyclopedia_of_Valuable_Receipts_%281897%29.tif/lossy-page1-500px-Pincers_and_Pliers_%E2%80%A2_p785_%E2%80%A2_Scammell%27s_Cyclopedia_of_Valuable_Receipts_%281897%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc119667811",
+   "title": "Pincers and Pliers \u2022 p785 \u2022 Scammell's Cyclopedia of Valuable Receipts (1897).tif",
+   "creator": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pincers_and_Pliers_%E2%80%A2_p785_%E2%80%A2_Scammell%27s_Cyclopedia_of_Valuable_Receipts_(1897).tif"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/1970s_carpenters_pincers_by_Swedish_tool_manufacturer_Kamasa_Tools.jpg/1280px-1970s_carpenters_pincers_by_Swedish_tool_manufacturer_Kamasa_Tools.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc175460941",
+   "title": "1970s carpenters pincers by Swedish tool manufacturer Kamasa Tools.jpg",
+   "creator": "R. Henrik Nilsson",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1970s_carpenters_pincers_by_Swedish_tool_manufacturer_Kamasa_Tools.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Klieste_klasicke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc2973543",
+   "title": "Klieste klasicke.jpg",
+   "creator": "Baran Ivo",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Klieste_klasicke.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pincers_%28PSF%29.png/1280px-Pincers_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc3872072",
+   "title": "Pincers (PSF).png",
+   "creator": "Pearson Scott Foresman",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pincers_(PSF).png"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/aa/web-large/14073.jpg",
+   "id": "met25664",
+   "title": "Pincers (Tenailles)",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/25664"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/125774.jpg",
+   "id": "met198838",
+   "title": "Douter",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/198838"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/SF81_8_228.jpg",
+   "id": "met186176",
+   "title": "Roman-style bowl with clear and multicolored band decoration",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/186176"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP243404.jpg",
+   "id": "met435852",
+   "title": "Two Children Teasing a Cat",
+   "creator": "Annibale Carracci",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/435852"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Earwig_wing1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc2336431",
+   "title": "Earwig wing1.jpg",
+   "creator": "Siga",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Earwig_wing1.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Forficula_auricularia_%28Forficulidae%29_%28Common_Earwig%29_-_%28nymph%29%2C_Arnhem%2C_the_Netherlands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc182201651",
+   "title": "Forficula auricularia (Forficulidae) (Common Earwig) - (nymph), Arnhem, the Netherlands.jpg",
+   "creator": "This image is created by user B. Schoenmakers at Waarneming.nl, a source of nature observations in the Netherlands.",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Forficula_auricularia_(Forficulidae)_(Common_Earwig)_-_(nymph),_Arnhem,_the_Netherlands.jpg"
+  }
+ ],
+ "STING": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Velvet_Ant%2C_F%2C_Stinger%2C_Hot_Springs_Village%2C_AR_2015-08-20-16.49.58_ZS_PMax_UDR_%2821286617219%29.jpg/1280px-Velvet_Ant%2C_F%2C_Stinger%2C_Hot_Springs_Village%2C_AR_2015-08-20-16.49.58_ZS_PMax_UDR_%2821286617219%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc48117971",
+   "title": "Velvet Ant, F, Stinger, Hot Springs Village, AR 2015-08-20-16.49.58 ZS PMax UDR (21286617219).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Velvet_Ant,_F,_Stinger,_Hot_Springs_Village,_AR_2015-08-20-16.49.58_ZS_PMax_UDR_(21286617219).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Apis_mellifera%2C_f%2C_close_up_sting%2C_Phil_Frank_2021-10-07-18.40.57_ZS_PMax_UDR_copy_%2851589390767%29.jpg/1280px-Apis_mellifera%2C_f%2C_close_up_sting%2C_Phil_Frank_2021-10-07-18.40.57_ZS_PMax_UDR_copy_%2851589390767%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc115255254",
+   "title": "Apis mellifera, f, close up sting, Phil Frank 2021-10-07-18.40.57 ZS PMax UDR copy (51589390767).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera,_f,_close_up_sting,_Phil_Frank_2021-10-07-18.40.57_ZS_PMax_UDR_copy_(51589390767).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Braconid_or_Ichneumon_Wasp%2C_Woodbridge%2C_Virginia.jpg/1280px-Braconid_or_Ichneumon_Wasp%2C_Woodbridge%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc54772830",
+   "title": "Braconid or Ichneumon Wasp, Woodbridge, Virginia.jpg",
+   "creator": "Judy Gallagher",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Braconid_or_Ichneumon_Wasp,_Woodbridge,_Virginia.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pollen_Wasp_with_clubbed_antennae._Ceramius_sp_%28C._fonscolombei-lusitanicus-hispanicus%29_%28Vespidae%3B_Masarinae%29_%2832413975022%29.jpg/1280px-Pollen_Wasp_with_clubbed_antennae._Ceramius_sp_%28C._fonscolombei-lusitanicus-hispanicus%29_%28Vespidae%3B_Masarinae%29_%2832413975022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc63757512",
+   "title": "Pollen Wasp with clubbed antennae. Ceramius sp (C. fonscolombei-lusitanicus-hispanicus) (Vespidae; Masarinae) (32413975022).jpg",
+   "creator": "gailhampshire from Cradley, Malvern, U.K",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pollen_Wasp_with_clubbed_antennae._Ceramius_sp_(C._fonscolombei-lusitanicus-hispanicus)_(Vespidae;_Masarinae)_(32413975022).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Polistes_carolina_stinger_%2816609732780%29.jpg/1280px-Polistes_carolina_stinger_%2816609732780%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc39211413",
+   "title": "Polistes carolina stinger (16609732780).jpg",
+   "creator": "Insects Unlocked",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Polistes_carolina_stinger_(16609732780).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Female_Red_Velvet_Ant_%2848449371737%29.jpg/1280px-Female_Red_Velvet_Ant_%2848449371737%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc139030025",
+   "title": "Female Red Velvet Ant (48449371737).jpg",
+   "creator": "Lisa Zins",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Female_Red_Velvet_Ant_(48449371737).jpg"
+  }
+ ],
+ "ANTENNA": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Nomada_denticulata%2C_m%2C_back%2C_Charles_Co._Maryland_2016-06-27-16.02.25_ZS_PMax_UDR_%2828408845845%29.jpg/1280px-Nomada_denticulata%2C_m%2C_back%2C_Charles_Co._Maryland_2016-06-27-16.02.25_ZS_PMax_UDR_%2828408845845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc50540017",
+   "title": "Nomada denticulata, m, back, Charles Co. Maryland 2016-06-27-16.02.25 ZS PMax UDR (28408845845).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nomada_denticulata,_m,_back,_Charles_Co._Maryland_2016-06-27-16.02.25_ZS_PMax_UDR_(28408845845).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Nomada_denticulata%2C_m%2C_right_side%2C_Charles_Co._Maryland_2016-06-27-16.34.47_ZS_PMax_UDR_%2827791809734%29.jpg/1280px-Nomada_denticulata%2C_m%2C_right_side%2C_Charles_Co._Maryland_2016-06-27-16.34.47_ZS_PMax_UDR_%2827791809734%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc50540020",
+   "title": "Nomada denticulata, m, right side, Charles Co. Maryland 2016-06-27-16.34.47 ZS PMax UDR (27791809734).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nomada_denticulata,_m,_right_side,_Charles_Co._Maryland_2016-06-27-16.34.47_ZS_PMax_UDR_(27791809734).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Nomada_denticulata%2C_m%2C_face%2C_Charles_Co._Maryland_2016-06-27-16.19.00_ZS_PMax_UDR_%2828375514456%29.jpg/1280px-Nomada_denticulata%2C_m%2C_face%2C_Charles_Co._Maryland_2016-06-27-16.19.00_ZS_PMax_UDR_%2828375514456%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc50539993",
+   "title": "Nomada denticulata, m, face, Charles Co. Maryland 2016-06-27-16.19.00 ZS PMax UDR (28375514456).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nomada_denticulata,_m,_face,_Charles_Co._Maryland_2016-06-27-16.19.00_ZS_PMax_UDR_(28375514456).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hoplitis_spoliata%2C_male%2C_side%2C_NY%2C_Franklin_Co_2014-07-01-12.50.46_ZS_PMax_%2814387932167%29.jpg/1280px-Hoplitis_spoliata%2C_male%2C_side%2C_NY%2C_Franklin_Co_2014-07-01-12.50.46_ZS_PMax_%2814387932167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc33774341",
+   "title": "Hoplitis spoliata, male, side, NY, Franklin Co 2014-07-01-12.50.46 ZS PMax (14387932167).jpg",
+   "creator": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hoplitis_spoliata,_male,_side,_NY,_Franklin_Co_2014-07-01-12.50.46_ZS_PMax_(14387932167).jpg"
+  }
+ ],
+ "LEG": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1969.53/1969.53_web.jpg",
+   "id": "cma144743",
+   "title": "A Hare and a Leg of Lamb",
+   "creator": "Jean-Baptiste Oudry (French, 1686\u20131755)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1969.53"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1982.42/1982.42_web.jpg",
+   "id": "cma150988",
+   "title": "Chair or Bed Leg with the God Bes",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1982.42"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1975.103.2/1975.103.2_web.jpg",
+   "id": "cma148058",
+   "title": "Chair Leg",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1975.103.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1975.103.1/1975.103.1_web.jpg",
+   "id": "cma148057",
+   "title": "Chair Leg",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1975.103.1"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/3384.jpg",
+   "id": "met247982",
+   "title": "Fragment of a bronze leg or support",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/247982"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP21597_edited.jpg",
+   "id": "met252872",
+   "title": "Vase fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/252872"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/sf16174349b.jpg",
+   "id": "met249145",
+   "title": "Vase fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/249145"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP231308.jpg",
+   "id": "met251366",
+   "title": "Bronze right foot and lower leg from a colossal statue",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/251366"
+  }
+ ],
+ "TWIG": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Staphylea_bumalda_twig_on_white.jpg/1280px-Staphylea_bumalda_twig_on_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc194013195",
+   "title": "Staphylea bumalda twig on white.jpg",
+   "creator": "Cartoffel",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Staphylea_bumalda_twig_on_white.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lonicera_caerulea_twig_w_fruit_on_white.jpg/1280px-Lonicera_caerulea_twig_w_fruit_on_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc194013197",
+   "title": "Lonicera caerulea twig w fruit on white.jpg",
+   "creator": "Cartoffel",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lonicera_caerulea_twig_w_fruit_on_white.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Zanthoxylum_simulans_twig.jpg/1280px-Zanthoxylum_simulans_twig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc198505480",
+   "title": "Zanthoxylum simulans twig.jpg",
+   "creator": "Cartoffel",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zanthoxylum_simulans_twig.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cherry_twig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc4255541",
+   "title": "Cherry twig.jpg",
+   "creator": "OlkhichaAppa at English Wikipedia",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cherry_twig.jpg"
+  }
+ ],
+ "WEB": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/TheCrossSpider.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc11167332",
+   "title": "TheCrossSpider.jpg",
+   "creator": "Leszek Leszczynski",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TheCrossSpider.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Red_Spider_Nebula_NGC_6537_%28Hubble%E2%80%99s_view%29_%28potm2510c%29.tiff/lossy-page1-1280px-Red_Spider_Nebula_NGC_6537_%28Hubble%E2%80%99s_view%29_%28potm2510c%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc177529410",
+   "title": "Red Spider Nebula NGC 6537 (Hubble\u2019s view) (potm2510c).tiff",
+   "creator": "ESA/Hubble &amp; NASA, G. Mellema (Leiden University, the Netherlands)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Red_Spider_Nebula_NGC_6537_(Hubble%E2%80%99s_view)_(potm2510c).tiff"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Red_Spider_Nebula_NGC_6537_%28Hubble%E2%80%99s_view%29_%28potm2510c%29.jpg/1280px-Red_Spider_Nebula_NGC_6537_%28Hubble%E2%80%99s_view%29_%28potm2510c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc177529416",
+   "title": "Red Spider Nebula NGC 6537 (Hubble\u2019s view) (potm2510c).jpg",
+   "creator": "ESA/Hubble &amp; NASA, G. Mellema (Leiden University, the Netherlands)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Red_Spider_Nebula_NGC_6537_(Hubble%E2%80%99s_view)_(potm2510c).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Monkey_orb_weaver_spider_%2823893255053%29.jpg/1280px-Monkey_orb_weaver_spider_%2823893255053%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc55322421",
+   "title": "Monkey orb weaver spider (23893255053).jpg",
+   "creator": "arian.suresh from Chennai, India",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Monkey_orb_weaver_spider_(23893255053).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/PuckMagazine16May1906.jpg/1280px-PuckMagazine16May1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc118839883",
+   "title": "PuckMagazine16May1906.jpg",
+   "creator": "Pughe, J. S. (John S.), 1870-1909, artist",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PuckMagazine16May1906.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Snowflake_on_web_Bytom.jpg/1280px-Snowflake_on_web_Bytom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc113336011",
+   "title": "Snowflake on web Bytom.jpg",
+   "creator": "Adrian Tync",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Snowflake_on_web_Bytom.jpg"
+  }
+ ],
+ "LEAF": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/The_Journal_of_Indian_Botany_May_1920_-_plate_1.jpg/1280px-The_Journal_of_Indian_Botany_May_1920_-_plate_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc153362751",
+   "title": "The Journal of Indian Botany May 1920 - plate 1.jpg",
+   "creator": "P. F. Fyson and K. Venkataraman",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Journal_of_Indian_Botany_May_1920_-_plate_1.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hanging_scroll%2C_painting_%28BM_1913%2C0501%2C0.366%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc90084349",
+   "title": "Hanging scroll, painting (BM 1913,0501,0.366).jpg",
+   "creator": "Painted by: Anonymous\n\nFormerly attributed to: Iwasa Matabei (\u5ca9\u4f50\u53c8\u5175\u885b)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hanging_scroll,_painting_(BM_1913,0501,0.366).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Specimens_referred_and_Mampituba_ecoregion_-_Hartmann_et_al_-_Sociedade_Brasileira_de_Ictiologia_-_001.jpg/1280px-Specimens_referred_and_Mampituba_ecoregion_-_Hartmann_et_al_-_Sociedade_Brasileira_de_Ictiologia_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc199287798",
+   "title": "Specimens referred and Mampituba ecoregion - Hartmann et al - Sociedade Brasileira de Ictiologia - 001.jpg",
+   "creator": "Hartmann, Caroline; Wingert, Juliana M.; Angrizani, Rafael C.; Malabarba, Luiz R. (authors of the source article; individual figure creator not specified)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Specimens_referred_and_Mampituba_ecoregion_-_Hartmann_et_al_-_Sociedade_Brasileira_de_Ictiologia_-_001.jpg"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1970.136/1970.136_web.jpg",
+   "id": "cma144931",
+   "title": "Brush Washer in Shape of a Leaf",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1970.136"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1955.302.7/1955.302.7_web.jpg",
+   "id": "cma132840",
+   "title": "Album of Seasonal Landscapes, Leaf G (previous leaf 7)",
+   "creator": "Xiao Yuncong (Chinese, 1596\u20131673)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1955.302.7"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1975.22.7/1975.22.7_web.jpg",
+   "id": "cma148242",
+   "title": "Album of Miscellaneous Subjects, Leaf 7",
+   "creator": "Fan Qi (Chinese, 1616\u2013after 1694)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1975.22.7"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1975.22.10/1975.22.10_web.jpg",
+   "id": "cma148235",
+   "title": "Album of Miscellaneous Subjects, Leaf 10",
+   "creator": "Fan Qi (Chinese, 1616\u2013after 1694)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1975.22.10"
+  }
+ ],
+ "HONEY": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Honey-Fruit-Mead-Brewing.jpg/1280px-Honey-Fruit-Mead-Brewing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc14598102",
+   "title": "Honey-Fruit-Mead-Brewing.jpg",
+   "creator": "Evan-Amos",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Honey-Fruit-Mead-Brewing.jpg"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP124704.jpg",
+   "id": "met19001",
+   "title": "Covered honey pot",
+   "creator": "Ott and Brewer",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/19001"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-14161-274.jpg",
+   "id": "met718082",
+   "title": "Vase",
+   "creator": "Olive Forbes Sherman",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/718082"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/md/web-large/sf52-46-1s1.jpg",
+   "id": "met468390",
+   "title": "Pot, Watering",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/468390"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP341318.jpg",
+   "id": "met668727",
+   "title": "\"Gypsy\" pitcher",
+   "creator": "E. & W. Bennett Pottery",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/668727"
+  }
+ ],
+ "POT": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_web.jpg",
+   "id": "cma152017",
+   "title": "Fire-flame Cooking Vessel (Ka'en Doki)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1984.68"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.25/1953.25_web.jpg",
+   "id": "cma130499",
+   "title": "Pair of Covered Tureens on Stand (Paire de pots-\u00e0-oille)",
+   "creator": "S\u00e8vres Porcelain Factory (French, est. 1756)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1953.25"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1962.279.335.b/1962.279.335.b_web.jpg",
+   "id": "cma137857",
+   "title": "The pious man\u2019s wife offers the seven-colored bird as food to her lover, but not finding its head, he breaks the pot and bowl in anger, from a Tuti-nama (Tales of a Parrot): Fifty-second Night",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1962.279.335.b"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1999.91/1999.91_web.jpg",
+   "id": "cma161327",
+   "title": "Vessel with Two Lugs",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1999.91"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/an/web-large/me34_107_28.jpg",
+   "id": "met323001",
+   "title": "Cooking pot",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/323001"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/an/web-large/me34_107_31.jpg",
+   "id": "met323004",
+   "title": "Cooking pot",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/323004"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/an/web-large/DP-16799-001.jpg",
+   "id": "met323153",
+   "title": "Cooking pot",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/323153"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/an/web-large/me34_107_27.jpg",
+   "id": "met323000",
+   "title": "Cooking pot",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/323000"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1980.74.4/1980.74.4_web.jpg",
+   "id": "cma150160",
+   "title": "Tea Pot",
+   "creator": "Carlo Bugatti (Italian, 1856\u20131940), Adrien-Aur\u00e9lien Hebrard (French, 1866\u20131937)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1980.74.4"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1980.74.5/1980.74.5_web.jpg",
+   "id": "cma150161",
+   "title": "Coffee Pot",
+   "creator": "Carlo Bugatti (Italian, 1856\u20131940), Adrien-Aur\u00e9lien Hebrard (French, 1866\u20131937)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1980.74.5"
+  }
+ ],
+ "PIE": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pie_chart_of_research_components.jpg/1280px-Pie_chart_of_research_components.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc105372680",
+   "title": "Pie chart of research components.jpg",
+   "creator": "Dasaptaerwin",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pie_chart_of_research_components.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Animated_colorful_pie_chart_small_slice.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc135780553",
+   "title": "Animated colorful pie chart small slice.gif",
+   "creator": "Amousey",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Animated_colorful_pie_chart_small_slice.gif"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Pie_chart_of_relative_incidences_of_thyroid_cancers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc107561563",
+   "title": "Pie chart of relative incidences of thyroid cancers.png",
+   "creator": "Mikael H\u00e4ggstr\u00f6m, M.D. Author info - Reusing images- Conflicts of interest:\u00a0 None\nMikael H\u00e4ggstr\u00f6m, M.D.",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pie_chart_of_relative_incidences_of_thyroid_cancers.png"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Pie_chart_of_thyroid_cancer_types_by_incidence.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc102646740",
+   "title": "Pie chart of thyroid cancer types by incidence.png",
+   "creator": "Mikael H\u00e4ggstr\u00f6m, M.D. Author info - Reusing images- Conflicts of interest:\u00a0 None\nMikael H\u00e4ggstr\u00f6m, M.D.",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pie_chart_of_thyroid_cancer_types_by_incidence.png"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Apple_cake_with_vanilla_ice_cream_2.jpg/1280px-Apple_cake_with_vanilla_ice_cream_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc88494704",
+   "title": "Apple cake with vanilla ice cream 2.jpg",
+   "creator": "W.carter",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Apple_pie_24.jpg/1280px-Apple_pie_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc100565381",
+   "title": "Apple pie 24.jpg",
+   "creator": "Shisma",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apple_pie_24.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Apple_pie_44.jpg/1280px-Apple_pie_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc102240604",
+   "title": "Apple pie 44.jpg",
+   "creator": "Shisma",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apple_pie_44.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Apple_pie_7.jpg/1280px-Apple_pie_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc100565329",
+   "title": "Apple pie 7.jpg",
+   "creator": "Shisma",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apple_pie_7.jpg"
+  }
+ ],
+ "BUN": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Saffron_bun_20051213_001.jpg/1280px-Saffron_bun_20051213_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc458699",
+   "title": "Saffron bun 20051213 001.jpg",
+   "creator": "Jonas Bergsten",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Saffron_bun_20051213_001.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Erica_%28Thorp%29_de_Berry_to_Thorp_family%2C_13_April_1918_%28a8934d39-b794-4fb6-8690-1bf6e76a156e%29.jpg/1280px-Erica_%28Thorp%29_de_Berry_to_Thorp_family%2C_13_April_1918_%28a8934d39-b794-4fb6-8690-1bf6e76a156e%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc133485258",
+   "title": "Erica (Thorp) de Berry to Thorp family, 13 April 1918 (a8934d39-b794-4fb6-8690-1bf6e76a156e).jpg",
+   "creator": "Erica (Thorp) de Berry (1890-1943)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Erica_(Thorp)_de_Berry_to_Thorp_family,_13_April_1918_(a8934d39-b794-4fb6-8690-1bf6e76a156e).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Erica_%28Thorp%29_de_Berry_to_Thorp_family%2C_13_April_1918_%2813d203f0-3a66-4be8-af84-af3e1d443e9e%29.jpg/1280px-Erica_%28Thorp%29_de_Berry_to_Thorp_family%2C_13_April_1918_%2813d203f0-3a66-4be8-af84-af3e1d443e9e%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc133421238",
+   "title": "Erica (Thorp) de Berry to Thorp family, 13 April 1918 (13d203f0-3a66-4be8-af84-af3e1d443e9e).jpg",
+   "creator": "Erica (Thorp) de Berry (1890-1943)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Erica_(Thorp)_de_Berry_to_Thorp_family,_13_April_1918_(13d203f0-3a66-4be8-af84-af3e1d443e9e).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Erica_%28Thorp%29_de_Berry_to_Thorp_family%2C_13_April_1918_%28d721b4ea-b3a6-4d87-8dc3-1a86c387ecbc%29.jpg/1280px-Erica_%28Thorp%29_de_Berry_to_Thorp_family%2C_13_April_1918_%28d721b4ea-b3a6-4d87-8dc3-1a86c387ecbc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc133522894",
+   "title": "Erica (Thorp) de Berry to Thorp family, 13 April 1918 (d721b4ea-b3a6-4d87-8dc3-1a86c387ecbc).jpg",
+   "creator": "Erica (Thorp) de Berry (1890-1943)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Erica_(Thorp)_de_Berry_to_Thorp_family,_13_April_1918_(d721b4ea-b3a6-4d87-8dc3-1a86c387ecbc).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/A_reform._%28BM_1868%2C0808.12296%29.jpg/1280px-A_reform._%28BM_1868%2C0808.12296%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc90124544",
+   "title": "A reform. (BM 1868,0808.12296).jpg",
+   "creator": "Print made by: Robert Seymour\n\nPublished by: Thomas McLean",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:A_reform._(BM_1868,0808.12296).jpg"
+  }
+ ],
+ "JAR": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1983.28/1983.28_web.jpg",
+   "id": "cma151444",
+   "title": "Jar",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1983.28"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1973.18/1973.18_web.jpg",
+   "id": "cma147441",
+   "title": "Storage Jar",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1973.18"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1986.14/1986.14_web.jpg",
+   "id": "cma153142",
+   "title": "Jar",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1986.14"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.13/1917.13_web.jpg",
+   "id": "cma97532",
+   "title": "Jar",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.13"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP291635.jpg",
+   "id": "met453623",
+   "title": "Storage Jar",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/453623"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/DP100732.jpg",
+   "id": "met548347",
+   "title": "Storage Jar",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/548347"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-22068-001.jpg",
+   "id": "met747045",
+   "title": "",
+   "creator": "Dave (later recorded as David Drake)",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/747045"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/DT11846.jpg",
+   "id": "met53628",
+   "title": "Storage jar",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/53628"
+  }
+ ],
+ "CAKE": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Entenmann-Cake-Donut.jpg/1280px-Entenmann-Cake-Donut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc14853196",
+   "title": "Entenmann-Cake-Donut.jpg",
+   "creator": "Evan-Amos",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Entenmann-Cake-Donut.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/LD-Swiss-Cake-Rolls.jpg/1280px-LD-Swiss-Cake-Rolls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc14735141",
+   "title": "LD-Swiss-Cake-Rolls.jpg",
+   "creator": "Evan-Amos",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:LD-Swiss-Cake-Rolls.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Doughnut-Plant-Coffee-Cake-Donut.jpg/1280px-Doughnut-Plant-Coffee-Cake-Donut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc80644214",
+   "title": "Doughnut-Plant-Coffee-Cake-Donut.jpg",
+   "creator": "Evan-Amos",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Doughnut-Plant-Coffee-Cake-Donut.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pink_Birthday_Party_Cake_Sprinkles_Background_-_Flickr_-_Poppy_Thomas_Hill.jpg/1280px-Pink_Birthday_Party_Cake_Sprinkles_Background_-_Flickr_-_Poppy_Thomas_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc106165199",
+   "title": "Pink Birthday Party Cake Sprinkles Background - Flickr - Poppy Thomas Hill.jpg",
+   "creator": "Poppy Thomas Hill from New Hampshire, USA",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pink_Birthday_Party_Cake_Sprinkles_Background_-_Flickr_-_Poppy_Thomas_Hill.jpg"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.233/1942.233_web.jpg",
+   "id": "cma121931",
+   "title": "Ink Cake with Wang Ziqiao",
+   "creator": "Fang Yulu (Chinese, active c. 1570\u20131619)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1942.233"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.212/1942.212_web.jpg",
+   "id": "cma121901",
+   "title": "Ink Cake with Architectural Design",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1942.212"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.215.10/1942.215.10_web.jpg",
+   "id": "cma121906",
+   "title": "Ink Stick from an Imperially Commissioned Set of Ink Stick with Images and Poems of Famous West Lake Sites",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1942.215.10"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.206.g/1942.206.g_web.jpg",
+   "id": "cma121896",
+   "title": "Box with Ink Cakes:  Blue Ink Cake in Shape of a Gui Scepter",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1942.206.g"
+  }
+ ],
+ "KETTLE": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.1565/1916.1565_web.jpg",
+   "id": "cma95883",
+   "title": "War Hat (or Kettle Hat)",
+   "creator": "Antonio Missaglia (Italian, 1416/17\u20131495/96)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1916.1565"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.1919/1916.1919_web.jpg",
+   "id": "cma96204",
+   "title": " Kettle Hat (War Hat)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1916.1919"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1980.11/1980.11_web.jpg",
+   "id": "cma149865",
+   "title": "Kettle with Crane Design",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1980.11"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1980.11.a/1980.11.a_web.jpg",
+   "id": "cma149866",
+   "title": "Kettle with Crane Design",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1980.11.a"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP-17355-001.jpg",
+   "id": "met52159",
+   "title": "Tray with rice stalks and a grasshopper on a tea kettle",
+   "creator": "Shibata Zeshin",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/52159"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/191874.jpg",
+   "id": "met2535",
+   "title": "Teakettle",
+   "creator": "J. Dunn",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/2535"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/191875.jpg",
+   "id": "met2536",
+   "title": "Teakettle",
+   "creator": "J. Dunn",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/2536"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/191873.jpg",
+   "id": "met2534",
+   "title": "Teakettle",
+   "creator": "J. Dunn",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/2534"
+  }
+ ],
+ "BOWL": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1965.467.a/1965.467.a_web.jpg",
+   "id": "cma393706",
+   "title": "Bowl",
+   "creator": "Benjamin Pyne (English, active 1693\u20131727)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1965.467.a"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1965.467/1965.467_web.jpg",
+   "id": "cma141927",
+   "title": "Monteith Bowl",
+   "creator": "Benjamin Pyne (English, active 1693\u20131727)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1965.467"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1948.206/1948.206_web.jpg",
+   "id": "cma125978",
+   "title": "Tea Bowl",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1948.206"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1986.24/1986.24_web.jpg",
+   "id": "cma153278",
+   "title": "Bowl",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1986.24"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/153266.jpg",
+   "id": "met752",
+   "title": "Bowl",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/752"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/174325.jpg",
+   "id": "met735",
+   "title": "Bowl",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/735"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/174324.jpg",
+   "id": "met734",
+   "title": "Bowl",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/734"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP705404.jpg",
+   "id": "met318465",
+   "title": "Bowl",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/318465"
+  }
+ ],
+ "SPOON": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.338/1917.338_web.jpg",
+   "id": "cma97695",
+   "title": "Spoon",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.338"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.336/1917.336_web.jpg",
+   "id": "cma97693",
+   "title": "Spoon",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.336"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1917.337/1917.337_web.jpg",
+   "id": "cma97694",
+   "title": "Spoon",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1917.337"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1964.39/1964.39_web.jpg",
+   "id": "cma140480",
+   "title": "Spoon with Saint Paul as an Athlete",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1964.39"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP254108.jpg",
+   "id": "met7828",
+   "title": "Spoon",
+   "creator": "Benjamin Wynkoop",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/7828"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP103152.jpg",
+   "id": "met236060",
+   "title": "Spoon",
+   "creator": "Louis Nicolle",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/236060"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP253669.jpg",
+   "id": "met7781",
+   "title": "Spoon",
+   "creator": "Cary Dunn",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/7781"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP345102.jpg",
+   "id": "met237055",
+   "title": "Spoon",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/237055"
+  }
+ ],
+ "FORK": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1987.210/1987.210_web.jpg",
+   "id": "cma153698",
+   "title": "Fork with Mule-Head Finial",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1987.210"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.500.11/1966.500.11_web.jpg",
+   "id": "cma142814",
+   "title": "Cake Fork",
+   "creator": "Feodor Ivanovich R\u00fcckert (Russian, 1840\u20131917), House of Faberg\u00e9 (Russian, 1842\u20131918)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.500.11"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1952.7/1952.7_web.jpg",
+   "id": "cma130299",
+   "title": "Fork with Animal Hoof Finial (Ornament)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1952.7"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2003.244.1/2003.244.1_web.jpg",
+   "id": "cma162667",
+   "title": "Dessert Fork with Hunt Scenes",
+   "creator": "Paul Storr (British, 1771\u20131844)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2003.244.1"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/md/web-large/L1996-64-1s5.jpg",
+   "id": "met469726",
+   "title": "Fork",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/469726"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP103152.jpg",
+   "id": "met200240",
+   "title": "Fork",
+   "creator": "Louis Nicolle",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/200240"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/an/web-large/DP-41760-001.jpg",
+   "id": "met323048",
+   "title": "Fork",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/323048"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/an/web-large/DP-41761-001.jpg",
+   "id": "met323050",
+   "title": "Fork",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/323050"
+  }
+ ],
+ "WHISK": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Fly_whisk_%28AM_2015.34.53-1%29.jpg/1280px-Fly_whisk_%28AM_2015.34.53-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc65613653",
+   "title": "Fly whisk (AM 2015.34.53-1).jpg",
+   "creator": "not researched",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fly_whisk_(AM_2015.34.53-1).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Balloon_spiral_ball_whisks.jpg/1280px-Balloon_spiral_ball_whisks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc21103757",
+   "title": "Balloon spiral ball whisks.jpg",
+   "creator": "Marie-Lan Nguyen",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Balloon_spiral_ball_whisks.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Vliegenkwast%2C_asset_a1JdeVZrwcRRWCIQeYsuFcj4.tif/lossy-page1-1280px-Vliegenkwast%2C_asset_a1JdeVZrwcRRWCIQeYsuFcj4.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc165110142",
+   "title": "Vliegenkwast, asset a1JdeVZrwcRRWCIQeYsuFcj4.tif",
+   "creator": "Bembe people",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vliegenkwast,_asset_a1JdeVZrwcRRWCIQeYsuFcj4.tif"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ford_A9568_NLGRF_photo_contact_sheet_%281976-04-25%29%28Gerald_Ford_Library%29.jpg/1280px-Ford_A9568_NLGRF_photo_contact_sheet_%281976-04-25%29%28Gerald_Ford_Library%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc23398373",
+   "title": "Ford A9568 NLGRF photo contact sheet (1976-04-25)(Gerald Ford Library).jpg",
+   "creator": "White House Photographic Office (WHPO) - Thomas",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ford_A9568_NLGRF_photo_contact_sheet_(1976-04-25)(Gerald_Ford_Library).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Okonomiyaki_cooking_1_by_yoppy.jpg/1280px-Okonomiyaki_cooking_1_by_yoppy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc2064162",
+   "title": "Okonomiyaki cooking 1 by yoppy.jpg",
+   "creator": "yoppy",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_cooking_1_by_yoppy.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg/1280px-Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc186069140",
+   "title": "Mixing eggs in a bowl with a whisk during meal preparation in a kitchen environment.jpg",
+   "creator": "Shixart1985",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mixing_eggs_in_a_bowl_with_a_whisk_during_meal_preparation_in_a_kitchen_environment.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Whisk_Ball_02.jpg/1280px-Whisk_Ball_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc80618833",
+   "title": "Whisk Ball 02.jpg",
+   "creator": "Sandra Fauconnier",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Whisk_Ball_02.jpg"
+  }
+ ],
+ "LADLE": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.386/1953.386_web.jpg",
+   "id": "cma130674",
+   "title": "Feast Ladle",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1953.386"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2013.52/2013.52_web.jpg",
+   "id": "cma171079",
+   "title": "Ceremonial Ladle (Wunkirmian or Wakemia)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2013.52"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1983.162/1983.162_web.jpg",
+   "id": "cma151308",
+   "title": "Ladle",
+   "creator": "Gorham Manufacturing Company (America, est. 1831)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1983.162"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1943.214/1943.214_web.jpg",
+   "id": "cma122944",
+   "title": "Ladle",
+   "creator": "George Aiken (American, 1765\u20131832)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1943.214"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/an/web-large/me34_107_82.jpg",
+   "id": "met323053",
+   "title": "Ladle",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/323053"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP211968.jpg",
+   "id": "met4660",
+   "title": "Ladle",
+   "creator": "Samuel Edwards",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/4660"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-15102-025.jpg",
+   "id": "met751538",
+   "title": "Ladle",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/751538"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP211946.jpg",
+   "id": "met8683",
+   "title": "Toddy Ladle",
+   "creator": "Joel Sayre",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/8683"
+  }
+ ],
+ "BOTTLE": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1943.52.2/1943.52.2_web.jpg",
+   "id": "cma123274",
+   "title": "Pharmacy Bottle",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1943.52.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.226/1944.226_web.jpg",
+   "id": "cma123679",
+   "title": "Pair of Bottle Coolers (Seaux \u00e0 rafra\u00eechir)",
+   "creator": "Saint Cloud Porcelain Factory (French)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1944.226"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1943.52.1/1943.52.1_web.jpg",
+   "id": "cma123273",
+   "title": "Pharmacy Bottle",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1943.52.1"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1992.113/1992.113_web.jpg",
+   "id": "cma156276",
+   "title": "Gourd-Shaped Bottle",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1992.113"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP206712.jpg",
+   "id": "met3692",
+   "title": "Figured bottle",
+   "creator": "Kensington Vial and Bottle Works of Sheets and Duffy",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/3692"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP252536.jpg",
+   "id": "met646",
+   "title": "Bottle",
+   "creator": "Daniel Greatbatch",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/646"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP252537.jpg",
+   "id": "met645",
+   "title": "Bottle",
+   "creator": "Daniel Greatbatch",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/645"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP234596.jpg",
+   "id": "met657",
+   "title": "Bottle",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/657"
+  }
+ ],
+ "CARROT": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Carrots_of_many_colors.jpg/1280px-Carrots_of_many_colors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc545126",
+   "title": "Carrots of many colors.jpg",
+   "creator": "Stephen Ausmus",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Carrots_of_many_colors.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/USDA_2026_Carrots.png/1280px-USDA_2026_Carrots.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc181533848",
+   "title": "USDA 2026 Carrots.png",
+   "creator": "U.S. Department of Health and Human Services",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:USDA_2026_Carrots.png"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Carrots_with_stems.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc238683",
+   "title": "Carrots with stems.jpg",
+   "creator": "Wikimedia Commons",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Carrots_with_stems.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/CarrotDiversityLg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc1079289",
+   "title": "CarrotDiversityLg.jpg",
+   "creator": "User Larsinio on en.wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:CarrotDiversityLg.jpg"
+  }
+ ],
+ "CANDLE": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1951.539/1951.539_web.jpg",
+   "id": "cma128948",
+   "title": "Candlestick",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1951.539"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.802/1942.802_web.jpg",
+   "id": "cma122542",
+   "title": "Paschal Candlestick",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1942.802"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1974.185/1974.185_web.jpg",
+   "id": "cma147819",
+   "title": "Pricket Candlestick",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1974.185"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1989.166/1989.166_web.jpg",
+   "id": "cma154530",
+   "title": "Candlesticks",
+   "creator": "Juste-Aur\u00e8le Meissonnier (French, 1695\u20131750)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1989.166"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/174930.jpg",
+   "id": "met1325",
+   "title": "Candlestick",
+   "creator": "Sellew and Company",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/1325"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/137825.jpg",
+   "id": "met1390",
+   "title": "Candlestick",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/1390"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/137825.jpg",
+   "id": "met1395",
+   "title": "Candlestick",
+   "creator": "Barlow",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/1395"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/153221.jpg",
+   "id": "met1213",
+   "title": "Candlestick",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/1213"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/White_candle_seamless_loop.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc98966175",
+   "title": "White candle seamless loop.gif",
+   "creator": "Jahobr",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:White_candle_seamless_loop.gif"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/White_candle_flickering_looped.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc98966173",
+   "title": "White candle flickering looped.gif",
+   "creator": "Jahobr",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:White_candle_flickering_looped.gif"
+  }
+ ],
+ "CHERRY": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bing_Cherries_%28USDA_ARS%29.jpg/1280px-Bing_Cherries_%28USDA_ARS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc232170",
+   "title": "Bing Cherries (USDA ARS).jpg",
+   "creator": "Peggy Greb, USDA ARS",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bing_Cherries_(USDA_ARS).jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Washington_C_D.C._Tidal_Basin_cherry_trees.jpg/1280px-Washington_C_D.C._Tidal_Basin_cherry_trees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc44873",
+   "title": "Washington C D.C. Tidal Basin cherry trees.jpg",
+   "creator": "USDA photo by Scott Bauer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Washington_C_D.C._Tidal_Basin_cherry_trees.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/ARS_tropical_fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc131213",
+   "title": "ARS tropical fruit.jpg",
+   "creator": "Wikimedia Commons",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ARS_tropical_fruit.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Matthew_L._Buffington_%2820210216-ARS-LSC-0431%29.jpg/1280px-Matthew_L._Buffington_%2820210216-ARS-LSC-0431%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc184928012",
+   "title": "Matthew L. Buffington (20210216-ARS-LSC-0431).jpg",
+   "creator": "USDAgov",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Matthew_L._Buffington_(20210216-ARS-LSC-0431).jpg"
+  }
+ ],
+ "APRON": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/81.30_CP4.jpg",
+   "id": "met156066",
+   "title": "Apron",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/156066"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/21.163_CP4.jpg",
+   "id": "met157841",
+   "title": "Apron",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/157841"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/1980.408.3.jpg",
+   "id": "met123766",
+   "title": "Apron",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/123766"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/CI42.69.7.jpg",
+   "id": "met122293",
+   "title": "Apron",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/122293"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2010.206/2010.206_web.jpg",
+   "id": "cma168427",
+   "title": "Under apron (iinkciya)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2010.206"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1918.551.d/1918.551.d_web.jpg",
+   "id": "cma98880",
+   "title": "Back Apron for the Royal Ceremonial Robe",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1918.551.d"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1918.560.1.c/1918.560.1.c_web.jpg",
+   "id": "cma98892",
+   "title": "Ceremonial Uniform: Groin Apron",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1918.560.1.c"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1942.494/1942.494_web.jpg",
+   "id": "cma122175",
+   "title": "Embroidered Taffeta Apron",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1942.494"
+  }
+ ],
+ "TOAST": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/ToastedWhiteBread.jpg/1280px-ToastedWhiteBread.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc1635252",
+   "title": "ToastedWhiteBread.jpg",
+   "creator": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ToastedWhiteBread.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Toast-Hawaii-2.jpg/1280px-Toast-Hawaii-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc57027327",
+   "title": "Toast-Hawaii-2.jpg",
+   "creator": "MartinThoma",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Toast-Hawaii-2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Toast-Hawaii-1.jpg/1280px-Toast-Hawaii-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc57027326",
+   "title": "Toast-Hawaii-1.jpg",
+   "creator": "MartinThoma",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Toast-Hawaii-1.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Toast_Hawaii_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc333559",
+   "title": "Toast Hawaii 2.jpg",
+   "creator": "No machine-readable author provided. Janeznovak assumed (based on copyright claims).",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Toast_Hawaii_2.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Toast_Hawaii_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "id": "wc333558",
+   "title": "Toast Hawaii 1.jpg",
+   "creator": "No machine-readable author provided. Janeznovak assumed (based on copyright claims).",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Toast_Hawaii_1.jpg"
+  }
+ ],
+ "FACE": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1925.944/1925.944_web.jpg",
+   "id": "cma108313",
+   "title": "Portrait Head of a Man",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1925.944"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1924.535/1924.535_web.jpg",
+   "id": "cma106466",
+   "title": "Head of a Bearded Man",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1924.535"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1921.1003/1921.1003_web.jpg",
+   "id": "cma102360",
+   "title": "Head of a Man",
+   "creator": "Michel Colombe (French, c. 1430\u2013c. 1513)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1921.1003"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1915.558/1915.558_web.jpg",
+   "id": "cma95007",
+   "title": "Fragment:  Head of a Man",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1915.558"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP261238.jpg",
+   "id": "met245497",
+   "title": "Head of a woman",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/245497"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/DP-15553-001.jpg",
+   "id": "met773251",
+   "title": "Head of a Woman",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/773251"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-1989_281_93_EGDP026390.jpg",
+   "id": "met544055",
+   "title": "Head of a woman",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/544055"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP-1339-002.jpg",
+   "id": "met468215",
+   "title": "Head of a Woman",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/468215"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1929.998/1929.998_web.jpg",
+   "id": "cma111518",
+   "title": "Portrait Head of Emperor Vespasian, Recut from Head of Nero",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1929.998"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1990.22/1990.22_web.jpg",
+   "id": "cma155499",
+   "title": "Memorial head (nsodie)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1990.22"
+  }
+ ],
+ "MASK": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1969.2/1969.2_web.jpg",
+   "id": "cma144495",
+   "title": "Buffalo Mask",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1969.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1935.304/1935.304_web.jpg",
+   "id": "cma115157",
+   "title": "Mask (Bwoom)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1935.304"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2004.84/2004.84_web.jpg",
+   "id": "cma163542",
+   "title": "Helmet Mask",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2004.84"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1953.457/1953.457_web.jpg",
+   "id": "cma130743",
+   "title": "Mask",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1953.457"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/aa/web-large/LC-19_115_2-002.jpg",
+   "id": "met22739",
+   "title": "Mask",
+   "creator": "My\u014dchin Muneakira",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/22739"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP108322.jpg",
+   "id": "met310350",
+   "title": "Mask",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/310350"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-13017-009.jpg",
+   "id": "met708744",
+   "title": "Mask",
+   "creator": "Condorhuasi-Alamito artist(s)",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/708744"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/aa/web-large/LC-14_100_45-007.jpg",
+   "id": "met22469",
+   "title": "Mask",
+   "creator": "My\u014dchin Muneakira",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/22469"
+  }
+ ],
+ "WIG": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/30.3.35_EGDP021609.jpg",
+   "id": "met551111",
+   "title": "Wig",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/551111"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/26.56.147_S.jpg",
+   "id": "met98379",
+   "title": "Wig",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/98379"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/08.187.7.jpg",
+   "id": "met98176",
+   "title": "Wig",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/98176"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/74.153.1g_front_CP4.jpg",
+   "id": "met156975",
+   "title": "Wig",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/156975"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1961.417/1961.417_web.jpg",
+   "id": "cma136942",
+   "title": "Head of Amenhotep III Wearing the Round Wig",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1961.417"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1914.795/1914.795_web.jpg",
+   "id": "cma94449",
+   "title": "Sidelocks and Elements of Wig Decoration",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1914.795"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1915.534/1915.534_web.jpg",
+   "id": "cma94979",
+   "title": "Nathaniel Hurd",
+   "creator": "John Singleton Copley (American, born The Thirteen Colonies, 1738\u20131815)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1915.534"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2007.1/2007.1_web.jpg",
+   "id": "cma165019",
+   "title": "Wig (uyembe matota, wiyembe, or pulumba)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2007.1"
+  }
+ ],
+ "SHIRT": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/1985.222.5_F.jpg",
+   "id": "met84219",
+   "title": "Shirt",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/84219"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/1993.142.1_F.jpg",
+   "id": "met80714",
+   "title": "Shirt",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/80714"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/36.3.54_EGDP015687.jpg",
+   "id": "met545137",
+   "title": "Shirt",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/545137"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/36.3.174_0021.jpg",
+   "id": "met548736",
+   "title": "Shirt",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/548736"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1984.1046/1984.1046_web.jpg",
+   "id": "cma151621",
+   "title": "Hide Shirt",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1984.1046"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2024.15/2024.15_web.jpg",
+   "id": "cma536477",
+   "title": "Workman in Red Flannel Shirt and Suspenders",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2024.15"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1915.534/1915.534_web.jpg",
+   "id": "cma94979",
+   "title": "Nathaniel Hurd",
+   "creator": "John Singleton Copley (American, born The Thirteen Colonies, 1738\u20131815)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1915.534"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1925.668/1925.668_web.jpg",
+   "id": "cma108043",
+   "title": "Tunic (Shirt) with Tapestry-woven Yoke",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1925.668"
+  }
+ ],
+ "DRESS": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/66.101.107_CP4.jpg",
+   "id": "met159482",
+   "title": "Dress",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/159482"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/48.134.1a-b_front_CP4.jpg",
+   "id": "met159244",
+   "title": "Dress",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/159244"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/46.168.2a-b_front_CP4.jpg",
+   "id": "met157943",
+   "title": "Dress",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/157943"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/41.995_CP4.jpg",
+   "id": "met159222",
+   "title": "Dress",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/159222"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1930.742/1930.742_web.jpg",
+   "id": "cma112320",
+   "title": "Belt for a Lady's Dress",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1930.742"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1951.280/1951.280_web.jpg",
+   "id": "cma128291",
+   "title": "Mentuemhat in Ecclesiastical Dress",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1951.280"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1944.431/1944.431_web.jpg",
+   "id": "cma123915",
+   "title": "Woman in a Striped Dress",
+   "creator": "Ker Xavier Roussel (French, 1867\u20131944), Auguste Clot (French, 1858\u20131936), Ambroise Vollard (French, 1867\u20131939)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1944.431"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2002.92/2002.92_web.jpg",
+   "id": "cma162397",
+   "title": "Eva Meurier in a Green Dress",
+   "creator": "Maurice Denis (French, 1870\u20131943)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2002.92"
+  }
+ ],
+ "SUIT": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-17358-011.jpg",
+   "id": "met459276",
+   "title": "Design for the Breastplate of a Suit of Armor",
+   "creator": "Etienne Delaune",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/459276"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP836032.jpg",
+   "id": "met355653",
+   "title": "Tomb Effigies: A Man in a Suit of Armor beside a Child",
+   "creator": "Eug\u00e8ne Delacroix",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/355653"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/as/web-large/13_67_83_O3.JPG",
+   "id": "met45585",
+   "title": "Case (Inr\u014d) with Design of a Suit of Armor (obverse); Flasks for Boys Festival (reverse)",
+   "creator": "Yamada J\u014dkasai (1681\u20131704)",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/45585"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ph/web-large/DP138041.jpg",
+   "id": "met286661",
+   "title": "[Parade Armor of the Duke of Savoy, Real Armer\u00eda de Madrid]",
+   "creator": "Jane Clifford",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/286661"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/1980.171.7ab_F.jpg",
+   "id": "met106702",
+   "title": "Gym suit",
+   "creator": "Columbia Gymnasium Suit Co.",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/106702"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/2002.529.5ace_F.jpg",
+   "id": "met85496",
+   "title": "Athletic ensemble",
+   "creator": "Columbia Gymnasium Suit Co.",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/85496"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/60.169.3a-b_CP4.jpg",
+   "id": "met159420",
+   "title": "Suit",
+   "creator": "Brokaw Brothers",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/159420"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/76.5.1a-b_front_CP4.jpg",
+   "id": "met159562",
+   "title": "Suit",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/159562"
+  }
+ ],
+ "COAT": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/43.133.4_CP4.jpg",
+   "id": "met159228",
+   "title": "Coat",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/159228"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/55.207.43a-b_front_CP4.jpg",
+   "id": "met157668",
+   "title": "Coat",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/157668"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/1977.298_F.jpg",
+   "id": "met84280",
+   "title": "Coat",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/84280"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/61.183_front_CP4.jpg",
+   "id": "met157728",
+   "title": "Coat",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/157728"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1996.2.1/1996.2.1_web.jpg",
+   "id": "cma159372",
+   "title": "Child\u2019s Coat with Ducks in Pearl Medallions",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1996.2.1"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1936.443/1936.443_web.jpg",
+   "id": "cma115730",
+   "title": "Man's Morning Coat",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1936.443"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1996.2/1996.2_web.jpg",
+   "id": "cma159371",
+   "title": "A Child\u2019s Coat with Ducks in Pearl Medallions and a Child's Pants",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1996.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1938.45/1938.45_web.jpg",
+   "id": "cma117843",
+   "title": "Boy in a Blue Coat",
+   "creator": "George Bellows (American, 1882\u20131925)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1938.45"
+  }
+ ],
+ "ARM": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-21_9_504.jpg",
+   "id": "met550030",
+   "title": "Arm fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/550030"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-57_180_112.jpg",
+   "id": "met549951",
+   "title": "Arm fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/549951"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-57_180_108.jpg",
+   "id": "met549814",
+   "title": "Arm fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/549814"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/an/web-large/DP-15117-007.jpg",
+   "id": "met325408",
+   "title": "Arm fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/325408"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1930.739/1930.739_web.jpg",
+   "id": "cma112316",
+   "title": "Arm Reliquary of the Apostles",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1930.739"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1983.208/1983.208_web.jpg",
+   "id": "cma151367",
+   "title": "Double-Arm Reliquary Cross",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1983.208"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1999.229/1999.229_web.jpg",
+   "id": "cma160970",
+   "title": "Reliquary Box with Scenes from the Life of John the Baptist",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1999.229"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1999.229.a/1999.229.a_web.jpg",
+   "id": "cma160971",
+   "title": "Reliquary Box with Scenes from the Life of John the Baptist",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1999.229.a"
+  }
+ ],
+ "GLOVE": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP151922.jpg",
+   "id": "met227647",
+   "title": "Glove",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/227647"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/1975.236.4.jpg",
+   "id": "met119797",
+   "title": "Gloves",
+   "creator": "Kayser-Roth Glove Co., Inc",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/119797"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-34074-002.jpg",
+   "id": "met200304",
+   "title": "Glove tray",
+   "creator": "M(?).B.",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/200304"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/SF1973_176_1-48_img2.jpg",
+   "id": "met210739",
+   "title": "Glove stretcher",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/210739"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.1511.1/1916.1511.1_web.jpg",
+   "id": "cma95825",
+   "title": "Jousting Glove (Main-de-Fer Gauntlet)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1916.1511.1"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1971.76/1971.76_web.jpg",
+   "id": "cma146183",
+   "title": "Circumcision ceremony for Akbar\u2019s sons, painting 126 from an Akbar-nama (Book of Akbar) of Abu\u2019l Fazl (Indian, 1551\u20131602)",
+   "creator": "Dharam Das (Indian, active c. 1580\u20131605)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1971.76"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2013.292.a/2013.292.a_web.jpg",
+   "id": "cma170784",
+   "title": "Hunting with falcons in a landscape (recto)",
+   "creator": "Abd al-Samad (Persian, c. 1510\u20131600)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2013.292.a"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1971.50/1971.50_web.jpg",
+   "id": "cma146152",
+   "title": "A Glove",
+   "creator": "Max Klinger (German, 1857\u20131920)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1971.50"
+  }
+ ],
+ "FIST": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/17.194.2299_EGDP015636.jpg",
+   "id": "met555532",
+   "title": "Fist",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/555532"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-15_43_42_EGDP023559.jpg",
+   "id": "met560913",
+   "title": "Fist amulet",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/560913"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/aa/web-large/LC-14_25_732-001-2-Edit.jpg",
+   "id": "met27220",
+   "title": "Fist Shield",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/27220"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/1987.394.134.JPG",
+   "id": "met315196",
+   "title": "Fist Ornament",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/315196"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ph/web-large/DP210186.jpg",
+   "id": "met283233",
+   "title": "[Auguste Rodin's The Clenched Hand]",
+   "creator": "Eug\u00e8ne Druet",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/283233"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-13618-025.jpg",
+   "id": "met207496",
+   "title": "The Clenched Left Hand (Study for Hand of Pierre de Wiessant)",
+   "creator": "Auguste Rodin",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/207496"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-21439-001.jpg",
+   "id": "met13134",
+   "title": "The Freedman",
+   "creator": "John Quincy Adams Ward",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/13134"
+  }
+ ],
+ "FOOT": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP20633.jpg",
+   "id": "met251536",
+   "title": "Foot fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/251536"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-21_9_578_view_2.jpg",
+   "id": "met549209",
+   "title": "Foot fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/549209"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-21_9_561.jpg",
+   "id": "met549850",
+   "title": "Foot fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/549850"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-21_9_506_view_3.jpg",
+   "id": "met549848",
+   "title": "Foot fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/549848"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1915.718.a/1915.718.a_web.jpg",
+   "id": "cma394919",
+   "title": "Foot from Red-Figure Kylix (Drinking Cup)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1915.718.a"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1996.299/1996.299_web.jpg",
+   "id": "cma159536",
+   "title": "Half Armor for the Foot Tournament",
+   "creator": "Pompeo della Cesa (Italian, active 1572\u201393)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1996.299"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1947.2028/1947.2028_web.jpg",
+   "id": "cma172659",
+   "title": "Dancer Looking at the Sole of her Right Foot",
+   "creator": "Edgar Degas (French, 1834\u20131917)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1947.2028"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2020.186/2020.186_web.jpg",
+   "id": "cma76525",
+   "title": "Ding Ware Bowl of the Xing Type with Bi-Disc Foot",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2020.186"
+  }
+ ],
+ "BOOT": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DVB06797_1_ff.jpg",
+   "id": "met719068",
+   "title": "Terracotta fragment of a kylix (drinking cup)",
+   "creator": "Boot Painter",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/719068"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DVB07873_1_ff.jpg",
+   "id": "met719069",
+   "title": "Terracotta rim fragment of a kylix (drinking cup)",
+   "creator": "Boot Painter",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/719069"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DVB06730_1_ff.jpg",
+   "id": "met719070",
+   "title": "Terracotta fragment of a kylix (drinking cup)",
+   "creator": "Boot Painter",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/719070"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DVB06780_1_ff.jpg",
+   "id": "met719071",
+   "title": "Terracotta fragment of a kylix (drinking cup)",
+   "creator": "Boot Painter",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/719071"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1993.158.2/1993.158.2_web.jpg",
+   "id": "cma157006",
+   "title": "Boot",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1993.158.2"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1993.158.1/1993.158.1_web.jpg",
+   "id": "cma157005",
+   "title": "Boot",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1993.158.1"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2023.97/2023.97_web.jpg",
+   "id": "cma86574",
+   "title": "Gilt-bronze Boot, One of a Pair",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2023.97"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1993.158/1993.158_web.jpg",
+   "id": "cma157004",
+   "title": "Pair of Boots",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1993.158"
+  }
+ ],
+ "SHOE": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1924.873/1924.873_web.jpg",
+   "id": "cma106856",
+   "title": "Black-Figure Kotyle (Drinking Cup): Animal Friezes",
+   "creator": "Shoe Lane Painter (Greek, early-mid 1900s)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1924.873"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1966.482/1966.482_web.jpg",
+   "id": "cma142783",
+   "title": "Miniature Shoe",
+   "creator": "House of Faberg\u00e9 (Russian, 1842\u20131918), Mikhail Evlampievich Perkhin (Russian, 1860\u20131903)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1966.482"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1932.650/1932.650_web.jpg",
+   "id": "cma113697",
+   "title": "Pair of Shoes",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1932.650"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1995.54.o/1995.54.o_web.jpg",
+   "id": "cma159254",
+   "title": "Shoe Suspended from a Ribbon",
+   "creator": "Pierre Roche (French, 1855\u20131922), Les Cents Bibliophiles",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1995.54.o"
+  }
+ ],
+ "KNEE": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-21_9_454.jpg",
+   "id": "met549774",
+   "title": "Knee fragment",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/549774"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/md/web-large/sf1993-3-7s3.jpg",
+   "id": "met466264",
+   "title": "Knee Brooch",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/466264"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/97877.jpg",
+   "id": "met4610",
+   "title": "Knee Buckle",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/4610"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/98532.jpg",
+   "id": "met4606",
+   "title": "Knee Buckle",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/4606"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP231308.jpg",
+   "id": "met251366",
+   "title": "Bronze right foot and lower leg from a colossal statue",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/251366"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP156215.jpg",
+   "id": "met247000",
+   "title": "Marble statue of a youthful Hercules",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/247000"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP156216.jpg",
+   "id": "met247001",
+   "title": "Marble statue of a bearded Hercules",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/247001"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-23252-001.jpg",
+   "id": "met248008",
+   "title": "Marble statue of a kore (maiden)",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/248008"
+  }
+ ],
+ "HAT": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/is/web-large/AR86.jpg",
+   "id": "met443612",
+   "title": "Hat",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/443612"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP18740.jpg",
+   "id": "met443613",
+   "title": "Hat",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/443613"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/is/web-large/AR735.jpg",
+   "id": "met443611",
+   "title": "Hat",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/443611"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/ci/web-large/69.105.18_view 1_CP3.jpg",
+   "id": "met156945",
+   "title": "Hat",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/156945"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1998.29/1998.29_web.jpg",
+   "id": "cma160469",
+   "title": "Hat (Kalyeem)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1998.29"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.1565/1916.1565_web.jpg",
+   "id": "cma95883",
+   "title": "War Hat (or Kettle Hat)",
+   "creator": "Antonio Missaglia (Italian, 1416/17\u20131495/96)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1916.1565"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1950.252/1950.252_web.jpg",
+   "id": "cma127573",
+   "title": "A Bearded Man Wearing a Hat",
+   "creator": "Rembrandt van Rijn (Dutch, 1606\u20131669)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1950.252"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.1919/1916.1919_web.jpg",
+   "id": "cma96204",
+   "title": " Kettle Hat (War Hat)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1916.1919"
+  }
+ ],
+ "TIE": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Wallace_at_University_of_Alabama_edit2.jpg/1280px-Wallace_at_University_of_Alabama_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc5001381",
+   "title": "Wallace at University of Alabama edit2.jpg",
+   "creator": "Warren K. Leffler, U.S. News &amp; World Report Magazine",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wallace_at_University_of_Alabama_edit2.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Edward_H._White_II_portrait.jpg/1280px-Edward_H._White_II_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc16090117",
+   "title": "Edward H. White II portrait.jpg",
+   "creator": "NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Edward_H._White_II_portrait.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/President_Barack_H._Obama%2C_background%2C_presents_a_Medal_of_Honor_to_former_U.S._Army_Sgt._1st_Class_Melvin_Morris_during_a_ceremony_March_18%2C_2014%2C_in_the_White_House_in_Washington%2C_D.C._Morris_received_140318-A-KH856-005.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc31700257",
+   "title": "President Barack H. Obama, background, presents a Medal of Honor to former U.S. Army Sgt. 1st Class Melvin Morris during a ceremony March 18, 2014, in the White House in Washington, D.C. Morris received 140318-A-KH856-005.jpg",
+   "creator": "SGT Mikki L. Sprenkle",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:President_Barack_H._Obama,_background,_presents_a_Medal_of_Honor_to_former_U.S._Army_Sgt._1st_Class_Melvin_Morris_during_a_ceremony_March_18,_2014,_in_the_White_House_in_Washington,_D.C._Morris_received_140318-A-KH856-005.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/President_Barack_Obama_%28background%29_presents_a_Medal_of_Honor_to_former_U.S._Army_Sgt._1st_Class_Melvin_Morris_during_a_ceremony_March_18%2C_2014%2C_in_the_White_House%2C_Washington%2C_D.C._-_140318-A-KH856-005_%28cropped%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "id": "wc144571161",
+   "title": "President Barack Obama (background) presents a Medal of Honor to former U.S. Army Sgt. 1st Class Melvin Morris during a ceremony March 18, 2014, in the White House, Washington, D.C. - 140318-A-KH856-005 (cropped).jpg",
+   "creator": "SGT Mikki L. Sprenkle",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_(background)_presents_a_Medal_of_Honor_to_former_U.S._Army_Sgt._1st_Class_Melvin_Morris_during_a_ceremony_March_18,_2014,_in_the_White_House,_Washington,_D.C._-_140318-A-KH856-005_(cropped).jpg"
+  }
+ ],
+ "RING": [
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1930.731/1930.731_web.jpg",
+   "id": "cma112308",
+   "title": "Monster Face: Door Ring Holder (Pushou)",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1930.731"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.658/1916.658_web.jpg",
+   "id": "cma97012",
+   "title": "Finger Ring with Frog",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1916.658"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1963.98/1963.98_web.jpg",
+   "id": "cma140087",
+   "title": "Finger Ring",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1963.98"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.103/1916.103_web.jpg",
+   "id": "cma95256",
+   "title": "Spiral Ring with Isis and Serapis",
+   "creator": "Cleveland Museum of Art",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1916.103"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/rl/web-large/sf-rlc-1975-1421_3.jpg",
+   "id": "met459960",
+   "title": "Chandelier with tabernacle (Kapellenkrone)",
+   "creator": "F. Ring Foundry",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/459960"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-29818-001.jpg",
+   "id": "met206153",
+   "title": "Gimmel ring (Twin ring)",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/206153"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP226195.jpg",
+   "id": "met478984",
+   "title": "Ring",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/478984"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP20343.jpg",
+   "id": "met246768",
+   "title": "Ring",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/246768"
+  }
+ ],
+ "WATCH": [
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP336529.jpg",
+   "id": "met199408",
+   "title": "Pocket watch",
+   "creator": "Robert Roskell",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/199408"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/17368.jpg",
+   "id": "met187197",
+   "title": "Pocket watch",
+   "creator": "Roches",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/187197"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/17320.jpg",
+   "id": "met187193",
+   "title": "Pocket watch",
+   "creator": "The Metropolitan Museum of Art",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/187193"
+  },
+  {
+   "url": "https://images.metmuseum.org/CRDImages/es/web-large/SF1979_498_1_img1.jpg",
+   "id": "met206812",
+   "title": "Pocket watch",
+   "creator": "Firm of Breguet et Fils",
+   "license": "CC0 (Met Open Access)",
+   "source": "https://www.metmuseum.org/art/collection/search/206812"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1945.25/1945.25_web.jpg",
+   "id": "cma124256",
+   "title": "Lion on the Watch",
+   "creator": "Jean-L\u00e9on G\u00e9r\u00f4me (French, 1824\u20131904)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1945.25"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/2017.105/2017.105_web.jpg",
+   "id": "cma302194",
+   "title": "Portrait of a Man Holding a Watch",
+   "creator": "Pieter Cornelisz van Slingelandt (Dutch)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/2017.105"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1961.421/1961.421_web.jpg",
+   "id": "cma136949",
+   "title": "Scholar Reclining and Watching Rising Clouds; Poem by Wang Wei",
+   "creator": "Ma Lin (Chinese, c. 1185\u2013after 1260)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1961.421"
+  },
+  {
+   "url": "https://openaccess-cdn.clevelandart.org/1961.421.1/1961.421.1_web.jpg",
+   "id": "cma136950",
+   "title": "Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei",
+   "creator": "Ma Lin (Chinese, c. 1185\u2013after 1260)",
+   "license": "CC0",
+   "source": "https://clevelandart.org/art/1961.421.1"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "_note": "word -> review-sheet columns (or candidate ids) to export; [] = no photo, the part is drawn as cut paper or a doodle",
+ "OWL": [7], "HEN": [1, 0], "CROW": [4, 1], "PARROT": [5, 6], "NEST": [], "EGG": [2], "PIGEON": [7, 3],
+ "WING": [], "FEATHER": [1, 0], "CLAW": [], "TALON": [6], "WORM": [], "CAGE": [1, 2], "SEED": [],
+ "ANT": [], "BEE": [1, 4], "FLY": [1, 4], "WASP": [3], "HIVE": [6, 2], "MOTH": [1, 2], "BEETLE": [3, 5],
+ "LARVA": [5], "PINCER": [2, 8], "STING": [], "ANTENNA": [], "LEG": [3, 7], "TWIG": [0, 1], "WEB": [],
+ "LEAF": [3], "HONEY": [0, 1],
+ "POT": [6, 5, 0], "PIE": [], "BUN": [0], "TEAPOT": [3, 0], "JAR": [7, 0, 4], "CAKE": [1], "KETTLE": [7],
+ "BOWL": [2, 7], "SPOON": [0, 5], "FORK": [1, 3], "WHISK": [1, 2], "LADLE": [0, 3], "BOTTLE": [4, 0], "CARROT": [1],
+ "CANDLE": [2, 4], "CHERRY": [], "APRON": [1, 3], "TOAST": [0],
+ "FACE": [7, 4, 9], "MASK": [4, 3, 6], "WIG": [2, 0], "SHIRT": [4, 7, 0], "DRESS": [0, 1], "SUIT": [3, 6],
+ "COAT": [0, 5], "HAND": [2], "ARM": [4], "GLOVE": [0, 1], "FIST": [5, 1],
+ "FOOT": [], "BOOT": [4, 6], "SHOE": [2], "KNEE": [4, 1], "HAT": [4], "TIE": [], "RING": [], "WATCH": [3, 0]
+}

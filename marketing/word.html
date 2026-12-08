@@ -1,0 +1,15 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>word</title>
+<style>
+  html, body { margin: 0; background: transparent; }
+  .word { display: flex; align-items: center; padding: 40px; gap: 0; width: max-content; }
+  .tile { position: relative; width: var(--s); height: var(--s); margin-right: var(--gap);
+    transform: translateY(var(--dy)) rotate(var(--rot)); display: grid; place-items: center; }
+  .tile svg.glyph { width: 100%; height: 100%; display: block; overflow: visible; }
+  .m0 { background-color: var(--m0-bg); background-image: var(--m0-tex); }
+  .m1 { background-color: var(--m1-bg); background-image: var(--m1-tex); }
+  .m2 { background-color: var(--m2-bg); background-image: var(--m2-tex); }
+  .m3 { background-color: var(--m3-bg); background-image: var(--m3-tex); }
+  .tile.inv { background-color: #141110; background-image: none; }
+</style></head>
+<body><div class="word"></div><script type="module" src="./word.ts"></script></body></html>

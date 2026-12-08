@@ -1,0 +1,73 @@
+// Hold-to-act buttons (START, END TURN): the action fires only after the button is held for a
+// while, so a stray tap never starts the game or wastes the cuts left. While held, the button's
+// --hold CSS variable runs from 0 to 1 (its loop draws in) and it carries the class `holding`.
+import { play } from './motion';
+
+// --- parameters ---------------------------------------------------------------------------------
+export const HOLD = {
+  /** How long to hold, ms. */
+  ms: 1000,
+  /** A release before this counts as a tap (the button can tell the player to hold), ms. */
+  tap: 300,
+};
+// ----------------------------------------------------------------------------------------------
+
+export interface HoldOptions {
+  /** Whether a hold may start now. */
+  can?: () => boolean;
+  onDone: () => void;
+  /** A quick tap instead of a hold. */
+  onTap?: () => void;
+  /** The little bump when it fires (deg of the button's own tilt). */
+  tilt?: number;
+}
+
+export function holdButton(el: HTMLElement, o: HoldOptions) {
+  let t0 = 0;
+  let raf = 0;
+  const stop = () => {
+    cancelAnimationFrame(raf);
+    t0 = 0;
+    el.classList.remove('holding');
+    el.style.setProperty('--hold', '0');
+  };
+  const tick = () => {
+    const p = Math.min(1, (performance.now() - t0) / HOLD.ms);
+    el.style.setProperty('--hold', p.toFixed(3));
+    if (p < 1) {
+      raf = requestAnimationFrame(tick);
+      return;
+    }
+    stop();
+    navigator.vibrate?.(30);
+    const t = o.tilt ?? -1;
+    void play(el, [{ transform: `rotate(${t}deg) scale(1)` }, { transform: `rotate(${t - 2}deg) scale(1.08)` }, { transform: `rotate(${t}deg) scale(1)` }], { duration: 260 });
+    o.onDone();
+  };
+  const begin = () => {
+    if ((el as HTMLButtonElement).disabled || t0 || (o.can && !o.can())) return;
+    t0 = performance.now();
+    el.classList.add('holding');
+    raf = requestAnimationFrame(tick);
+  };
+  el.addEventListener('pointerdown', (e) => {
+    el.setPointerCapture(e.pointerId);
+    begin();
+  });
+  el.addEventListener('pointerup', () => {
+    if (t0 && performance.now() - t0 < HOLD.tap) o.onTap?.();
+    stop();
+  });
+  el.addEventListener('pointercancel', stop);
+  el.addEventListener('contextmenu', (e) => e.preventDefault());
+  el.addEventListener('keydown', (e) => {
+    if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
+      e.preventDefault();
+      begin();
+    }
+  });
+  el.addEventListener('keyup', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') stop();
+  });
+  return { stop };
+}
