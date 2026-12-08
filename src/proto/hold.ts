@@ -25,15 +25,37 @@ export interface HoldOptions {
 export function holdButton(el: HTMLElement, o: HoldOptions) {
   let t0 = 0;
   let raf = 0;
+  // The loop draws itself round: dashes sized to each stroke's real length, set here rather than
+  // through pathLength, which some webviews (iOS) ignore for dashes.
+  const lens = new Map<SVGPathElement, number>();
+  const draw = (p: number | null) => {
+    for (const path of el.querySelectorAll<SVGPathElement>('svg path')) {
+      if (p === null) {
+        path.style.strokeDasharray = '';
+        path.style.strokeDashoffset = '';
+        continue;
+      }
+      let len = lens.get(path);
+      if (len === undefined) {
+        // dashes in real length: pathLength would rescale them where it is honoured
+        path.removeAttribute('pathLength');
+        lens.set(path, (len = path.getTotalLength()));
+      }
+      path.style.strokeDasharray = `${len} ${len}`;
+      path.style.strokeDashoffset = String(len * (1 - p));
+    }
+  };
   const stop = () => {
     cancelAnimationFrame(raf);
     t0 = 0;
     el.classList.remove('holding');
     el.style.setProperty('--hold', '0');
+    draw(null);
   };
   const tick = () => {
     const p = Math.min(1, (performance.now() - t0) / HOLD.ms);
     el.style.setProperty('--hold', p.toFixed(3));
+    draw(p);
     if (p < 1) {
       raf = requestAnimationFrame(tick);
       return;
@@ -48,6 +70,7 @@ export function holdButton(el: HTMLElement, o: HoldOptions) {
     if ((el as HTMLButtonElement).disabled || t0 || (o.can && !o.can())) return;
     t0 = performance.now();
     el.classList.add('holding');
+    draw(0);
     raf = requestAnimationFrame(tick);
   };
   el.addEventListener('pointerdown', (e) => {
