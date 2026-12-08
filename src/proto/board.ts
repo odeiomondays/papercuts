@@ -655,10 +655,7 @@ function renderGuides(ghost: Map<number, Pos> | null) {
     const top = piece[0]![1];
     for (let c = 0; c < COLS; c++) {
       if (c === sc || !game.canMove(sc, c)) continue;
-      const k = game.clone();
-      k.move(sc, c);
-      let lr = -1;
-      for (let r = 0; r < ROWS && lr < 0; r++) if (k.letterAt(c, r)?.id === letters[0]!.id) lr = r;
+      const lr = game.previewMove(sc, c);
       if (lr < 0) continue;
       const glyphs = letters
         .map((l, i) => letterSvg(l.ch, l.mag, l.clip ?? l.id, l.id).replace('<svg class="glyph"', `<svg class="glyph" x="${c * 100 + 14}" y="${(lr + i) * 100 + 14}" width="72" height="72"`))

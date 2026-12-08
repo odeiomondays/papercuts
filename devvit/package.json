@@ -1,0 +1,32 @@
+{
+  "private": true,
+  "name": "papercuts-game",
+  "version": "0.0.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "devvit playtest",
+    "deploy": "vite build && devvit upload",
+    "launch": "npm run deploy && devvit publish",
+    "login": "devvit login",
+    "type-check": "tsc -p . && tsc -p tsconfig.client.json"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "@devvit/start": "0.15.7",
+    "@devvit/web": "0.15.7",
+    "@hono/node-server": "2.1.11",
+    "devvit": "0.15.7",
+    "hono": "5.0.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/three": "^0.187.0",
+    "typescript": "6.0.3",
+    "vite": "8.4.2"
+  }
+}

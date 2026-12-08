@@ -28,7 +28,10 @@ import { setSpeed } from './motion';
 import * as sfx from './sfx';
 import * as stage from './stage';
 import { S, syncView } from './state';
+import loadingCard from './loading.html?raw';
 
+// the loading card (already in the page where the host put it there), until the game is up
+if (!document.getElementById('loading')) document.body.insertAdjacentHTML('afterbegin', loadingCard);
 document.documentElement.lang = S.lang === 'pt' ? 'pt-BR' : 'en';
 sfx.setMuted(S.params.get('mute') === '1');
 const [dict] = await Promise.all([fetch(LANGS[S.lang].dict).then(async (r) => parseDict(await r.text())), loadArt(), loadFonts()]);
@@ -147,3 +150,7 @@ function devSetup() {
 }
 
 start();
+// the game is up: the loading card fades away
+const loading = document.getElementById('loading');
+loading?.classList.add('out');
+setTimeout(() => loading?.remove(), 400);

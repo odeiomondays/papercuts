@@ -206,7 +206,7 @@ button { font: inherit; color: inherit; }
 .m2 { background-color: var(--m2-bg); background-image: var(--m2-tex); }
 .m3 { background-color: var(--m3-bg); background-image: var(--m3-tex); }
 /* a clipping cut from a black page (letters.ts TREATMENT): the whole piece is black */
-.tile.inv { background-color: var(--inv-black, #141110); background-image: none; }
+.tile.inv, .fxtile.inv { background-color: var(--inv-black, #141110); background-image: none; }
 
 /* ---------- 9 previews and marks ---------- */
 .liftshadow {
@@ -217,7 +217,7 @@ button { font: inherit; color: inherit; }
 }
 .liftshadow.on { opacity: 1; }
 .tile.lift, .tile.snip { z-index: 4; transform: translateY(-7%) scale(1.1) rotate(-5deg); }
-.tile.snip { z-index: 5; animation: snipwobble 0.7s ease-in-out infinite alternate; }
+.tile.snip { z-index: 5; transform: translate(38%, -38%) scale(0.78) rotate(-12deg); animation: snipwobble 0.7s ease-in-out infinite alternate; }
 @keyframes snipwobble { from { transform: translate(38%, -38%) scale(0.78) rotate(-12deg); } to { transform: translate(38%, -42%) scale(0.78) rotate(-8deg); } }
 .tile.ghost { opacity: 0.55; filter: grayscale(0.5) contrast(0.9); outline: 2px dashed rgba(23, 20, 14, 0.65); outline-offset: -5px; }
 
@@ -630,7 +630,7 @@ button { font: inherit; color: inherit; }
   left: calc(var(--c) * 100% / 7 + 100% / 7 * (1 - var(--tw)) / 2); top: calc((var(--r) + 0.04) * 100% / 6);
 }
 /* the base transform matches .tile.snip without its animation (reduced motion) */
-.snippop.on { opacity: 1; transform: translateY(-7%) scale(1.24) rotate(-5deg); animation: snippop 0.7s ease-in-out infinite alternate; }
+.snippop.on { opacity: 1; transform: translate(38%, -38%) scale(0.92) rotate(-12deg); animation: snippop 0.7s ease-in-out infinite alternate; }
 @keyframes snippop { from { transform: translate(38%, -38%) scale(0.92) rotate(-12deg); } to { transform: translate(38%, -42%) scale(0.92) rotate(-8deg); } }
 
 /* ---------- start screen: the 3D box and its tape (intro.ts) ---------- */

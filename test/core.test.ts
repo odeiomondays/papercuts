@@ -483,3 +483,15 @@ describe('tape cycle and round limit', () => {
     expect(g.round).toBe(g.maxRounds + 1);
   });
 });
+
+describe('move preview', () => {
+  it('shows a landing for every legal move, even one that forms a word', () => {
+    for (const date of ['2026-12-01', '2026-12-05', '2026-12-08', '2027-01-03']) {
+      const g = new Game(makeChallenge(date, { themeId: 'sea' }), dict);
+      for (let from = 0; from < COLS; from++) for (let to = 0; to < COLS; to++) {
+        if (!g.canMove(from, to)) continue;
+        expect(g.previewMove(from, to)).toBeGreaterThanOrEqual(0);
+      }
+    }
+  });
+});

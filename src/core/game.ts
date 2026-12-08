@@ -345,6 +345,22 @@ export class Game {
     return this.log.slice(start);
   }
 
+  /**
+   * Where a move puts the travelling piece (top row in `to`), before any word it forms is read:
+   * a preview must show the landing even when the move scores.
+   */
+  previewMove(from: number, to: number): number {
+    if (!this.canMove(from, to)) return -1;
+    const k = this.clone();
+    const cells = k.movablePiece(from)!;
+    const letters = cells.map(([c, r]) => k.grid[c]![r]!);
+    for (const [c, r] of cells) k.grid[c]![r] = null;
+    k.bottomRun(to, letters.length)!.forEach((r, i) => (k.grid[to]![r] = letters[i]!));
+    k.gravity();
+    for (let r = 0; r < ROWS; r++) if (k.grid[to]![r]?.id === letters[0]!.id) return r;
+    return -1;
+  }
+
   move(from: number, to: number): GameEvent[] {
     if (!this.canMove(from, to)) throw new Error(`illegal move ${from}->${to}`);
     const start = this.log.length;

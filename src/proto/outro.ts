@@ -86,7 +86,12 @@ export function showOutro() {
   layer.classList.add('on');
   for (const el of layer.querySelectorAll<HTMLElement>('.fit')) fit(el);
   pose(layer.querySelector<SVGSVGElement>('.end-boss svg')!, won);
+  // for a host page (the Reddit app records results): the game is over
+  dispatchEvent(new CustomEvent(END_EVENT, { detail: { date: ch.date, won, turns: game.round, pct } }));
 }
+
+/** Sent on window when a game ends, with { date, won, turns, pct }. */
+export const END_EVENT = 'papercuts:end';
 
 /** Puts the boss in its end pose, holds its face, and frames the svg round its cut-outs. */
 function pose(svg: SVGSVGElement, won: boolean) {

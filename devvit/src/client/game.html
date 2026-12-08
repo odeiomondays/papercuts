@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>PAPERCUTS</title>
+    <!-- on Reddit the prototype settings are hidden -->
+    <style>.dev { display: none !important; }</style>
+  </head>
+  <body>
+<div id="loading" role="status" aria-label="Loading PAPERCUTS">
+<style>
+@font-face { font-family: 'Courier Prime'; font-weight: 700; src: url(fonts/courier-prime-700.woff2) format('woff2'); }
+@font-face { font-family: 'Permanent Marker'; src: url(fonts/permanent-marker.woff2) format('woff2'); }
+#loading { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #edf6f8; color: #070202; transition: opacity 0.3s; }
+#loading.out { opacity: 0; pointer-events: none; }
+#loading h1 { margin: 0; font: 700 clamp(40px, 14vw, 64px)/1 'Courier Prime', monospace; text-transform: uppercase; transform: rotate(-1deg); }
+#loading .cut { position: relative; width: min(260px, 66vw); height: 24px; }
+/* a dashed cut line drawn across, stop-motion (16 fps), the scissors at its tip */
+#loading .cut i { position: absolute; left: 0; top: 11px; height: 0; border-top: 2.5px dashed #070202; animation: ld-cut 1.6s steps(26) infinite; }
+#loading .cut b { position: absolute; top: 0; font: 400 22px/1 'Permanent Marker', cursive; animation: ld-scis 1.6s steps(26) infinite; }
+#loading p { margin: 0; font: 700 13px/1 'Courier Prime', monospace; letter-spacing: 0.14em; text-transform: uppercase; }
+@keyframes ld-cut { from { width: 0; } to { width: 100%; } }
+@keyframes ld-scis { from { left: -6px; } to { left: calc(100% - 10px); } }
+</style>
+<h1>Papercuts</h1>
+<div class="cut"><i></i><b>&#9986;&#xFE0E;</b></div>
+<p>cutting today's paper&hellip;</p>
+</div>
+    <div id="app"></div>
+    <script type="module" src="game.ts"></script>
+  </body>
+</html>

@@ -13,11 +13,13 @@ const js = read('.js');
 const css = read('.css');
 if (js.includes('</script')) throw new Error('bundle contains </script; cannot inline');
 
+// the loading card, up until the game has its art, words and fonts (main.ts takes it away)
+const loading = readFileSync('src/proto/loading.html', 'utf8');
 const page = `<title>Cutcutcut</title>
 <style>
 ${css}
 </style>
-<div id="app"></div>
+${loading}<div id="app"></div>
 <script type="module">
 ${js}
 </script>
