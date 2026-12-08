@@ -168,6 +168,8 @@ function renderTiles(opts: { first?: boolean; enter?: boolean }) {
   // (no words are read, so it shows the shape, not the answer). Tapping again confirms.
   const ghost = sel && S.game.canCut(...sel) ? S.game.previewCut(...sel) : null;
   const strips = stripLayout(grid, ghost, sel);
+  // the picked letter floats aside with the rest of its piece (letters glued together lift as one)
+  const lifted = snipPiece(sel, ghost);
   const seen = new Set<number>();
   let entering = 0;
   const incoming: { el: HTMLElement; delay: number }[] = [];
@@ -186,20 +188,21 @@ function renderTiles(opts: { first?: boolean; enter?: boolean }) {
         }
       }
       const isSel = !!sel && sel[0] === c && sel[1] === r;
-      const [gc, gr] = (!isSel && ghost?.get(l.id)) || [c, r];
+      const isSnip = lifted.cells.some(([x, y]) => x === c && y === r);
+      const [gc, gr] = (!isSel && !isSnip && ghost?.get(l.id)) || [c, r];
       el.style.setProperty('--c', String(gc));
       el.style.setProperty('--r', String(gr));
       el.style.opacity = '';
       // Strips: stacked pieces of one clipping read as one strip of paper, so an intruder shows as
       // a break in it. Every piece of a strip turns around the strip's middle, so seams meet.
-      const s = (!isSel && strips.get(l.id)) || null;
+      const s = (!isSel && !isSnip && strips.get(l.id)) || null;
       el.style.setProperty('--t0', s ? String(s.t0) : '');
       el.style.setProperty('--hh', s ? String(s.h) : '');
-      el.style.setProperty('--oy', s ? `${s.oy.toFixed(1)}%` : '');
+      el.style.setProperty('--oy', s ? `${s.oy.toFixed(1)}%` : isSnip ? lifted.oy(r) : '');
       el.style.clipPath = cutPath(l.id, !!s?.up, !!s?.down);
-      const moved = !!ghost && !isSel && (gc !== c || gr !== r);
+      const moved = !!ghost && !isSel && !isSnip && (gc !== c || gr !== r);
       // the picked piece lifts off the page; if it can be cut, it floats aside (see .guides)
-      el.classList.toggle('snip', isSel && !!ghost);
+      el.classList.toggle('snip', isSnip);
       el.classList.toggle('lift', isSel && !ghost && !S.game.isTaped(c, r));
       el.classList.toggle('ghost', moved);
       el.classList.toggle('glued', S.view.tapes.some((t) => t.cells.some(([tc, tr]) => tc === c && tr === r)) && !moved);
@@ -223,26 +226,53 @@ function renderTiles(opts: { first?: boolean; enter?: boolean }) {
   }
   // the piece about to be cut gets a white sticker edge: a white copy of its shape, a little
   // bigger, floating with it just behind (a filter would be clipped by the piece's clip-path)
-  let pop = $('.tiles').querySelector<HTMLElement>('.snippop');
-  if (!pop) {
-    pop = document.createElement('span');
+  // (one per letter of the floating piece)
+  const pops = [...$('.tiles').querySelectorAll<HTMLElement>('.snippop')];
+  while (pops.length < Math.max(1, lifted.cells.length)) {
+    const pop = document.createElement('span');
     pop.className = 'snippop';
     $('.tiles').appendChild(pop);
+    pops.push(pop);
   }
-  const snipEl = sel && ghost ? tiles.get(grid[sel[0]]?.[sel[1]]?.id ?? -1) : undefined;
-  pop.classList.toggle('on', !!snipEl);
-  if (sel && snipEl) {
-    pop.style.setProperty('--c', String(sel[0]));
-    pop.style.setProperty('--r', String(sel[1]));
-    pop.style.clipPath = snipEl.style.clipPath;
-  }
-  const lifted = !!sel && !!grid[sel[0]]?.[sel[1]] && !ghost && !S.game.isTaped(...sel);
-  shadow.classList.toggle('on', lifted);
+  pops.forEach((pop, i) => {
+    const cell = lifted.cells[i];
+    const el = cell && tiles.get(grid[cell[0]]?.[cell[1]]?.id ?? -1);
+    pop.classList.toggle('on', !!el);
+    if (!cell || !el) return;
+    pop.style.setProperty('--c', String(cell[0]));
+    pop.style.setProperty('--r', String(cell[1]));
+    pop.style.setProperty('--oy', lifted.oy(cell[1]));
+    pop.style.clipPath = el.style.clipPath;
+  });
+  const liftedPiece = !!sel && !!grid[sel[0]]?.[sel[1]] && !ghost && !S.game.isTaped(...sel);
+  shadow.classList.toggle('on', liftedPiece);
   if (sel) {
     shadow.style.setProperty('--c', String(sel[0]));
     shadow.style.setProperty('--r', String(sel[1]));
   }
   return ghost;
+}
+
+/** Tile and its pop scale/turn (.tile.snip): the floating piece pivots round its own middle. */
+const SNIP = { scale: 0.78, turn: -12, tileH: 0.92 };
+
+/**
+ * The piece that floats aside while a letter is picked for cutting: every cell of the picked
+ * letter's piece, and each cell's pivot (transform-origin y) so they turn as one.
+ */
+function snipPiece(sel: [number, number] | null, ghost: Map<number, Pos> | null) {
+  const cells: Pos[] = sel && ghost ? S.game.pieceCells(...sel) : [];
+  const mid = cells.length ? (cells[0]![1] + cells.at(-1)![1] + 1) / 2 : 0;
+  return { cells, oy: (r: number) => `${(50 + ((mid - r - 0.5) / SNIP.tileH) * 100).toFixed(1)}%` };
+}
+
+/** Where the picked letter's middle ends up, off its cell's middle, in board units (cell = 100). */
+function snipShift(sel: [number, number]) {
+  const cells = S.game.pieceCells(...sel);
+  if (cells.length < 2) return [0, 0] as const;
+  const dy = (sel[1] + 0.5 - (cells[0]![1] + cells.at(-1)![1] + 1) / 2) * 100;
+  const t = (SNIP.turn * Math.PI) / 180;
+  return [-SNIP.scale * dy * Math.sin(t), (SNIP.scale * Math.cos(t) - 1) * dy] as const;
 }
 
 export const tileOf = (id: number) => tiles.get(id);
@@ -641,7 +671,8 @@ function renderGuides(ghost: Map<number, Pos> | null) {
       const y1 = cy(r), y2 = cy(to[1]) + (up ? 44 : -44);
       out += `<path class="trail" d="M${cx(c)} ${y1}L${cx(to[0])} ${y2}"/><path class="trail-head" d="M${cx(to[0]) - 9} ${y2 + (up ? 12 : -12)}L${cx(to[0])} ${y2}L${cx(to[0]) + 9} ${y2 + (up ? 12 : -12)}"/>`;
     }
-    const fx = cx(sc) + 30, fy = cy(sr) - 32;
+    const [sx, sy] = snipShift(sel);
+    const fx = cx(sc) + 30 + sx, fy = cy(sr) - 32 + sy;
     // the cut line and the scissors get the boss face's sticker edge (a white band), so they read
     // over any paper; the piece itself gets one from .snippop
     out += `<g class="cutpop"><rect class="cutline" x="${fx - 37}" y="${fy - 37}" width="74" height="74" rx="8" transform="rotate(-10 ${fx} ${fy})"/>`;
