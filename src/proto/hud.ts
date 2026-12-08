@@ -5,7 +5,8 @@ import type { GameEvent } from '../core/game';
 import { EXPRESSIONS, MOODS, type Expression, type Mood } from './boss-config';
 import { $ } from './dom';
 import { icon } from './icons';
-import { rngOf, roughRect, tallySvg } from './rough';
+import { tallySvg } from './rough';
+import { hideOutro, showOutro } from './outro';
 import { addIcon, icons3dReady, type Icon3D, type Pose } from './icons3d';
 import { forcedMotion, play, reduced, setForcedMotion, systemReduced } from './motion';
 import * as sfx from './sfx';
@@ -33,6 +34,10 @@ export function initHud(h: Handlers) {
     if (b?.classList.contains('again')) h.onRestart();
     if (b?.classList.contains('copy')) void navigator.clipboard?.writeText(shareText());
   });
+  // the end screen's TRY AGAIN (lost)
+  $('.outro').addEventListener('click', (e) => {
+    if ((e.target as HTMLElement).closest('.again')) h.onRestart();
+  });
 }
 
 export function resetHud() {
@@ -41,6 +46,7 @@ export function resetHud() {
   resultShown = false;
   $('.result-layer').innerHTML = '';
   $('.result-layer').classList.remove('on');
+  hideOutro();
 }
 
 // --- 3D icons in the HUD -------------------------------------------------------------------------
@@ -198,6 +204,7 @@ function initHold(onEnd: () => void) {
 export function logEvents(events: GameEvent[]) {
   const { T } = S;
   for (const e of events) {
+    if (e.t === 'word' && e.damage > S.tally.best) S.tally = { ...S.tally, best: e.damage, bestWord: e.word };
     if (e.t === 'word' && e.tore != null) S.log.unshift({ text: T.toreTape(e.word), kind: 'tape' });
     else if (e.t === 'word') {
       const tag = [e.kind === 'part' ? T.partTag : e.kind === 'theme' ? T.themeTag : '', e.mono ? T.monoTag(e.word.length) : ''].filter(Boolean).join(' · ');
@@ -231,23 +238,12 @@ export function shareText() {
   return `Cutcutcut · ${ch.date} · ${T.diff[ch.difficulty.id]}\n${ch.name}: ${res} · ${T.shareParts(ripped, game.parts.length)} ✂️`;
 }
 
-/** At the end of a game, a card slides up over the board. */
+/** At the end of a game, the end screen (outro.ts) comes up over everything. */
 function renderResult() {
-  const layer = $('.result-layer');
   const show = !S.busy && S.view.status !== 'playing';
-  if (!show || resultShown) {
-    if (!show) layer.classList.remove('on');
-    return;
-  }
+  if (!show || resultShown) return;
   resultShown = true;
-  const { T } = S;
-  const won = S.view.status === 'won';
-  layer.innerHTML = `<div class="result ${S.view.status}" role="dialog" aria-label="${won ? T.resultWon : T.resultLost}">
-      <svg class="r-frame" viewBox="0 0 360 220" preserveAspectRatio="none" aria-hidden="true"><path d="${roughRect(4, 4, 352, 212, 16, rngOf(`result:${S.game.challenge.seed}`))}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
-      <div class="r-kicker">${S.game.challenge.name}</div>
-      <h3>${won ? T.resultWon : T.resultLost}</h3><pre>${shareText()}</pre>
-      <div class="row"><button class="btn copy">${icon('copy')} ${T.copy}</button><button class="btn again">${icon('replay')} ${T.again}</button></div></div>`;
-  requestAnimationFrame(() => layer.classList.add('on'));
+  showOutro();
 }
 
 // ---------- prototype settings ----------

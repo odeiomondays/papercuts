@@ -76,6 +76,14 @@ const EN = {
   introDiff: 'difficulty',
   introBoss: "today's boss",
   introTips: ['Cut or move letters to form vertical words', 'Use the tips to attack more effectively'],
+  endWon: 'won!',
+  endLost: 'lost',
+  endIn: (n: number) => `in ${n} turns`,
+  endCut: (pct: number) => `${pct}% cut`,
+  endStats: ['words', 'best hit', 'letters cut'],
+  endBestWord: 'best word',
+  endBack: 'come back tomorrow!',
+  endAgain: 'try again',
   startGame: 'Start cutting',
 };
 
@@ -153,6 +161,14 @@ const PT: typeof EN = {
   introDiff: 'dificuldade',
   introBoss: 'chefe do dia',
   introTips: ['Corte ou mova letras para formar palavras na vertical', 'Use as dicas para atacar com mais força'],
+  endWon: 'venceu!',
+  endLost: 'perdeu',
+  endIn: (n) => `em ${n} turnos`,
+  endCut: (pct) => `${pct}% picotado`,
+  endStats: ['palavras', 'maior golpe', 'letras cortadas'],
+  endBestWord: 'melhor palavra',
+  endBack: 'volte amanhã!',
+  endAgain: 'tentar de novo',
   startGame: 'Comece a cortar',
 };
 

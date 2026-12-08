@@ -564,24 +564,24 @@ button { font: inherit; color: inherit; }
 /* ---------- start screen (intro.ts) ---------- */
 /* laid out as in Figma (INTRO_LAYOUT): a 393 x 852 card scaled to the screen, each piece placed
    by its centre (.ic); what stands in front of the 3D box lives in .intro-front, over its canvas */
-.intro {
+.intro, .outro {
   position: fixed; inset: 0; z-index: 40; display: none; overflow: hidden; color: var(--marker);
   background: var(--paper) var(--paper-img, none) top / 100% auto no-repeat; /* the page's sheet */
 }
-.intro.on { display: block; animation: introin 0.3s ease-out; }
+.intro.on, .outro.on { display: block; animation: introin 0.3s ease-out; }
 @keyframes introin { from { opacity: 0; } }
 .intro-card { position: absolute; left: 50%; top: 50%; width: 393px; height: 852px; margin: -426px 0 0 -196.5px; transform: scale(var(--intro-k, 1)); }
 .intro-front { position: fixed; inset: 0; z-index: 47; pointer-events: none; overflow: hidden; color: #070202; }
 .ic { position: absolute; margin: 0; display: flex; align-items: center; justify-content: center; text-align: center; white-space: nowrap; }
-.intro .date { font: 700 15px/1 var(--type); letter-spacing: 0.06em; }
+:is(.intro, .outro) .date { font: 700 15px/1 var(--type); letter-spacing: 0.06em; }
 .intro .bosslbl { font: 700 13px/1 var(--type); letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
 .intro-scis { position: absolute; display: block; }
-.intro .title { font: 700 69.12px/1 var(--type); text-transform: uppercase; }
+:is(.intro, .outro) .title { font: 700 69.12px/1 var(--type); text-transform: uppercase; }
 .intro-box { position: absolute; display: block; }
-.intro .val { font: 400 26px/1 var(--hand); text-transform: uppercase; }
-.intro .lbl { font: 700 12px/1 var(--type); letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
-.intro .rule { overflow: visible; }
-.intro .scrap svg { display: block; width: 100%; height: 100%; overflow: visible; }
+:is(.intro, .outro) .val { font: 400 26px/1 var(--hand); text-transform: uppercase; }
+:is(.intro, .outro) .lbl { font: 700 12px/1 var(--type); letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+:is(.intro, .outro) .rule { overflow: visible; }
+:is(.intro, .outro) .scrap svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .intro .tip { font: 700 13px/15px var(--type); white-space: normal; text-transform: uppercase; color: var(--paper); }
 .start { position: absolute; padding: 0; border: 0; background: none; color: var(--marker); cursor: pointer; touch-action: none; }
 .startloop { position: absolute; left: 50%; top: 50%; width: 388.888px; height: 163px; margin: -81.5px 0 0 -194.444px; transform: rotate(168.11deg) scaleY(-1) scale(0.9, 0.92); }
@@ -597,7 +597,25 @@ button { font: inherit; color: inherit; }
 .intro-front .turns { flex-direction: column; line-height: 1; text-transform: uppercase; }
 .intro-front .turns .n { font: 400 28px/1 var(--hand); }
 .intro-front .turns .t { font: 700 13px/1 var(--type); letter-spacing: 0.06em; }
-@media (prefers-reduced-motion: reduce) { .intro.on { animation-duration: 0.01s; } }
+@media (prefers-reduced-motion: reduce) { .intro.on, .outro.on { animation-duration: 0.01s; } }
+/* ---------- end screen (outro.ts, END_LAYOUT): the start screen's card, the boss knocked crooked ---------- */
+.outro { z-index: 46; }
+.outro.on ~ .ink3d { visibility: hidden; }
+.outro .ic { justify-content: safe center; align-items: safe center; }
+.end-boss { position: absolute; }
+.end-boss svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.outro .creature .part { animation: none !important; }
+.outro .creature .dymo { display: none; }
+.outro .blob { display: block; color: var(--theme-accent, #fc580f); }
+.outro .blob svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; }
+.outro .outcome { flex-direction: column; line-height: 1; text-transform: uppercase; }
+.outro .outcome .n { font: 400 28px/1 var(--hand); max-width: 100%; }
+.outro .outcome .t { font: 700 13px/1 var(--type); letter-spacing: 0.06em; max-width: 100%; }
+.outro .best { flex-direction: column; gap: 3px; color: var(--paper); text-transform: uppercase; }
+.outro .best .t { font: 700 12px/1 var(--type); letter-spacing: 0.06em; }
+.outro .best .w { font: 400 22px/1 var(--hand); max-width: 100%; }
+.outro .back { font: 400 38px/0.9 var(--hand); text-transform: uppercase; white-space: normal; }
+
 /* a new piece waits invisible in its place while its copy flies out of the box (board.ts flyFromBox) */
 .tile.incoming { opacity: 0 !important; transition: none; }
 .box .boxart { transform-origin: 30% 100%; top: 28px; } /* the open lid stands clear of the board's last row */

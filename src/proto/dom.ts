@@ -54,5 +54,6 @@ export function buildSkeleton() {
     <details class="dev"><summary>${icon('sliders')} ${S.T.dev}</summary><div class="devbody"></div></details>
     <div class="result-layer"></div>
     <div class="intro"></div>
+    <div class="outro"></div>
     <div class="fx" aria-hidden="true"></div>`;
 }

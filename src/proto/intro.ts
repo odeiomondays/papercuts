@@ -55,7 +55,7 @@ export const INTRO = {
 };
 // ----------------------------------------------------------------------------------------------
 
-type Box = [cx: number, cy: number, w: number, h: number, deg: number];
+export type Box = [cx: number, cy: number, w: number, h: number, deg: number];
 
 /** The start screen as laid out in Figma (file 3DtyjyKESYh1TX4d7lsra2, frame 2092:4487), on a
  * 393 x 852 card scaled to fit the screen: each piece is its centre, size and tilt, px and deg. */
@@ -109,11 +109,11 @@ export function introAccent(s: Scheme) {
   return PALETTE[pick ?? 'orange'].medium;
 }
 
-const at = ([cx, cy, w, h, deg]: Box, extra = '') =>
+export const at = ([cx, cy, w, h, deg]: Box, extra = '') =>
   `left:${(cx - w / 2).toFixed(2)}px;top:${(cy - h / 2).toFixed(2)}px;width:${w}px;height:${h}px;transform:rotate(${deg}deg)${extra}`;
 
 /** Shrinks a line (or a block) of text until it fits its box. */
-function fit(el: HTMLElement, min = 8) {
+export function fit(el: HTMLElement, min = 8) {
   let px = parseFloat(getComputedStyle(el).fontSize);
   while (px > min && (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1)) {
     px -= 0.5;
@@ -122,7 +122,7 @@ function fit(el: HTMLElement, min = 8) {
 }
 
 /** The card's scale: as big as the screen allows. */
-function scaleCard() {
+export function scaleCard() {
   const [w, h] = INTRO_LAYOUT.size;
   document.documentElement.style.setProperty('--intro-k', String(Math.min(innerWidth / w, innerHeight / h)));
 }

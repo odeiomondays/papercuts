@@ -55,6 +55,7 @@ function start(intro = true) {
   document.documentElement.style.setProperty('--theme-accent', introAccent(colors));
   S.selected = null;
   S.busy = false;
+  S.tally = { cuts: 0, best: 0, bestWord: '' };
   S.log = [{ text: S.T.intro(S.T.diff[S.game.challenge.difficulty.id], S.game.challenge.theme.name), kind: 'info' }];
   board.resetBoard();
   stage.resetStage();
@@ -79,6 +80,7 @@ async function act(run: () => GameEvent[], turn: Turn) {
   if (S.busy || S.game.status !== 'playing') return;
   S.selected = null;
   const events = run();
+  if (turn.kind === 'cut') S.tally.cuts++;
   hud.logEvents(events);
   S.busy = true;
   try {

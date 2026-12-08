@@ -6,7 +6,7 @@
 // EXPRESSIONS combine features. REACTIONS say which expression a game event triggers and for how
 // long. MOTION tunes the idle puppet animation (CSS reads these as custom properties).
 
-export type Expression = 'neutral' | 'look' | 'pain' | 'shock' | 'grin' | 'worried' | 'laugh' | 'dead';
+export type Expression = 'neutral' | 'look' | 'pain' | 'shock' | 'grin' | 'worried' | 'laugh' | 'dead' | 'beaten';
 
 export interface Feature {
   /** Inline SVG, centred on 0,0, in face units. */
@@ -49,7 +49,8 @@ export const FEATURES: Record<string, Feature> = {
   'mouth-3': art('mouth', 3, [319.7, 159, 198.832, 112.831]),
   'mouth-4': art('mouth', 4, [266, 167, 282.738, 96.3327]),
   'mouth-5': art('mouth', 5, [0, 0, 814, 370]),
-  // the knocked-out face keeps its drawn X eyes
+  // the knocked-out face keeps its drawn X eyes; the beaten one shuts them
+  'eye-shut': { svg: `<path d="M-10-3Q0 7 10-3" stroke="${INK}" stroke-width="4" stroke-linecap="round" fill="none"/>` },
   'eye-x': { svg: `<path d="M-8-8 8 8M8-8-8 8" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>` },
 };
 
@@ -68,6 +69,7 @@ export const EXPRESSIONS: Record<Expression, FaceDef> = {
   worried: { eye: 'eye-1', mouth: 'mouth-4' }, // low on HP
   laugh: { eye: 'eye-5', mouth: 'mouth-1' },
   dead: { eye: 'eye-x', mouth: 'mouth-3' },
+  beaten: { eye: 'eye-shut', mouth: 'mouth-4' }, // the end screen: eyes shut, sad
 };
 
 export const FACE = {

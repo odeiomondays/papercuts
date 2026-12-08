@@ -41,6 +41,8 @@ export const S = {
   /** A turn is playing out: input waits (a tap only speeds it up). */
   busy: false,
   log: [] as LogLine[],
+  /** The end screen's numbers: pieces cut, the biggest hit and its word. */
+  tally: { cuts: 0, best: 0, bestWord: '' },
 };
 
 export function syncView() {
