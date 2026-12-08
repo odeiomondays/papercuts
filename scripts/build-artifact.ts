@@ -25,6 +25,23 @@ ${js}
 
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'cutcutcut.html'), page);
+// the same page as a whole document, for a plain web host (GitHub Pages): a phone needs the
+// viewport tag, or it lays the page out 980 px wide and shrinks it
+writeFileSync(
+  join(out, 'index.html'),
+  `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PAPERCUTS</title>
+</head>
+<body>
+${page.replace(/^<title>[^<]*<\/title>\s*/, '')}
+</body>
+</html>
+`,
+);
 copyFileSync(join(dist, 'dict.txt'), join(out, 'dict.txt'));
 // pt-BR debug build (?lang=pt)
 copyFileSync(join(dist, 'dict-pt.txt'), join(out, 'dict-pt.txt'));

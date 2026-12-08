@@ -1,4 +1,6 @@
-# Cutcutcut (prototype)
+# PAPERCUTS (prototype)
+
+Play it: https://odeiomondays.github.io/papercuts/ (rebuilt on every push to `main`).
 
 Daily collage word-battle for Reddit's Game of the Day hackathon. This folder holds the rules
 engine and a playable browser prototype with placeholder art; the Devvit app comes next.
